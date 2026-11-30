@@ -628,7 +628,50 @@
       "origen": "catalogo_usuario_20261123",
       "verificacion": "2026-11-23: video decodificado en 2 pasadas FFmpeg desde GitHub Actions; disponibilidad y derechos en Argentina NO confirmados | 2026-11-23: variantes unificadas; 0 respaldos conservados. | ",
       "logo_origen": "FutbolTotal",
-      "backups": []
+      "backups": [
+        {
+          "url": "https://g4.proy-hor.transport.edge-access.net/a06/ngrp:gcba_video4-100042_all/Playlist.m3u8?sense=true",
+          "headers": {
+            "User-Agent": "Mozilla/5.0"
+          }
+        },
+        {
+          "url": "https://g3.proy-slo.transport.edge-access.net/a06/ngrp:gcba_video4-100042_all/Playlist.m3u8?sense=true",
+          "headers": {
+            "User-Agent": "Mozilla/5.0"
+          }
+        },
+        {
+          "url": "https://g5.proy-hor.transport.edge-access.net/a08/ngrp:gcba_video4-100042_all/Playlist.m3u8?sense=true",
+          "headers": {
+            "User-Agent": "Mozilla/5.0"
+          }
+        },
+        {
+          "url": "https://prepublish.f.qaotic.net/b06/ngrp:gcba_video3-100042_all/Playlist.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0"
+          }
+        },
+        {
+          "url": "http://181.209.114.13:8000/play/a06e/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0"
+          }
+        },
+        {
+          "url": "http://181.13.252.102:8000/play/a06e/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0"
+          }
+        },
+        {
+          "url": "http://200.55.244.75:8000/play/a06e/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0"
+          }
+        }
+      ]
     },
     {
       "nombre": "Canal del Congreso",
