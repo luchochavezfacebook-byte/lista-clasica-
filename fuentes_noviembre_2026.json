@@ -387,7 +387,8 @@
       "categoria": "Argentina TV",
       "url": "https://vivo.solumedia.com:19360/canal7salta/canal7salta.m3u8",
       "verificacion": "2026-11-21: HLS, segmento y 2 segundos de video decodificados en GitHub Actions (primera muestra: 50 fotogramas; segunda muestra: 50 fotogramas). Pendiente TV Box y continuidad.",
-      "origen": "iptv-org/iptv"
+      "origen": "iptv-org/iptv",
+      "logo": "https://i.imgur.com/CudG6sl.png"
     },
     {
       "nombre": "Canal 20 Villa Maria",
