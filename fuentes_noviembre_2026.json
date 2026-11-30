@@ -381,15 +381,6 @@
       "origen": "iptv-org/iptv"
     },
     {
-      "nombre": "Canal 5 TV Chepes",
-      "tvg_id": "Canal5TVChepes.ar",
-      "pais": "Argentina",
-      "categoria": "Argentina TV",
-      "url": "https://videostream.shockmedia.com.ar:19360/canal5alfatvchepes/canal5alfatvchepes.m3u8",
-      "verificacion": "2026-11-21: HLS, segmento y 2 segundos de video decodificados en GitHub Actions (primera muestra: 50 fotogramas; segunda muestra: 50 fotogramas). Pendiente TV Box y continuidad.",
-      "origen": "iptv-org/iptv"
-    },
-    {
       "nombre": "Canal 7 Salta",
       "tvg_id": "Canal7Salta.ar",
       "pais": "Argentina",
