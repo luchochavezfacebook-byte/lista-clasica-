@@ -213,16 +213,6 @@
       "pais": "Argentina"
     },
     {
-      "nombre": "Canal 79 Santa Clara del Mar",
-      "tvg_id": "MundoTV.0028",
-      "categoria": "Argentina TV",
-      "url": "https://streamconex.com:19360/santaclara-1/santaclara-1.m3u8",
-      "verificacion": "Importado de ft-mundotv.json; pendiente prueba real en TV FULL PRO.",
-      "logo": "https://i.imgur.com/I93ypGY.png",
-      "categoria_original": "Mundo TV / GENERAL",
-      "pais": "Argentina"
-    },
-    {
       "nombre": "Canal Más Televisión",
       "tvg_id": "MundoTV.0030",
       "categoria": "Argentina TV",

@@ -111,9 +111,6 @@ https://streamconex.com:19360/lacosta/lacosta.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://streamconex.com:19360/mardelplata/mardelplata.m3u8
 
-#EXTINF:-1 tvg-id="MundoTV.0028" tvg-name="Canal 79 Santa Clara del Mar" tvg-logo="https://i.imgur.com/I93ypGY.png" group-title="Televisión Nacional",Canal 79 Santa Clara del Mar
-https://streamconex.com:19360/santaclara-1/santaclara-1.m3u8
-
 #EXTINF:-1 tvg-id="MundoTV.0020" tvg-name="Canal 8 TV+" tvg-logo="https://i.imgur.com/peOIG1F.png" group-title="Televisión Nacional",Canal 8 TV+
 https://movil.ejeserver.com/live/canal8tv.m3u8
 
