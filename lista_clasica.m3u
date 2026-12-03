@@ -370,9 +370,8 @@ http://45.188.229.33:8000/play/a1b1/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a020/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a08z/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
-#EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a129/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1k1/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
-http://45.173.231.22:8000/play/a081/index.m3u8
+http://45.188.229.33:8000/play/a129/index.m3u8
 
 #EXTINF:-1 tvg-id="Usuario20261123.0729" tvg-name="TNT Sports Premium" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/tnt-sports-premium-ab0c01.png" group-title="Deportes",TNT Sports Premium
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
