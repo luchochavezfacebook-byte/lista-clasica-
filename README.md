@@ -1,5 +1,11 @@
 # Lista Clásica — TV FULL PRO (V63)
 
+## Baja de 40 canales sin señal — 09/12/2026
+
+Se retiraron de Lista Clásica **40 canales cuya URL principal falló dos veces** (lista HLS, variante o primer segmento) **y no tenían respaldo funcional**: Lista Clásica pasa de **625 a 585 canales**. A24 y Canal 4 Jujuy se conservan porque su respaldo sí responde. Los 282 canales con `http://` o puertos no estándar no pudieron probarse y siguen sin cambios.
+
+Las bajas se hicieron agregando cada `tvg_id` a `omitidos` en `ediciones_lista_clasica.json` (que ahora también aplica a los canales Flow históricos y al anexo manual), así que **no reaparecen al regenerar**. La lista de canales, URLs y motivos está en [diagnosticos/bajas_20261209.json](diagnosticos/bajas_20261209.json). Las pruebas se hicieron fuera de Argentina: los errores 403 (radios stweb.tv, TyC Sports 24) pueden ser geobloqueo. Para restaurar uno, quitar su `tvg_id` de `omitidos` y ejecutar `scripts/generar_lista.py`.
+
 ## Canales nuevos consolidados y logos — 23/11/2026
 
 Se reorganizaron las **594 fuentes** que había añadido el usuario en **196 canales visibles**, conservando **398 URL alternativas como respaldos**. Todos los canales nuevos tienen logo: **123 logos de Fútbol Total**, **46 de IPTV-org** y **27 identificadores PNG locales con el nombre** para marcas no encontradas. La Lista Clásica ahora tiene **549 entradas HLS visibles**, sin tocar los **353 canales históricos** (comparación exacta de cada entrada, incluida su metadata).
