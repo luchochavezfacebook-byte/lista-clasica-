@@ -107,23 +107,23 @@
       "nombre": "A24",
       "tvg_id": "A24.ar",
       "categoria": "Argentina TV",
-      "url": "http://138.59.227.20:8000/play/a05u/index.m3u8",
+      "url": "http://45.238.54.67:8000/play/a03g/index.m3u8",
       "user_agent": "Mozilla/5.0",
-      "verificacion": "2026-12-09: usuario reporta que la fuente anterior no reproduce. Tres candidatas públicas encontradas en repositorios GitHub; reproducción, continuidad y autorización de distribución no verificadas. Fuente anterior conservada como último respaldo; prueba en TV Box pendiente.",
+      "verificacion": "2026-12-09: usuario reporta que 138.59.227.20 y g1.proy-hor no reproducen. Se promueve 45.238.54.67 a principal para prueba en TV FULL PRO, sin verificar reproducción ni autorización de distribución. Se conservan las otras fuentes y la original como último respaldo.",
       "categoria_original": "Noticias Argentina",
       "pais": "Argentina",
       "logo": "https://i.postimg.cc/VL2YNmHh/images-q-tbn-ANd9Gc-T8yf-XBu-Qmon9WVy3ETX9fuq0w4U8Hvq391YA-s.png",
       "backups": [
         {
-          "url": "https://g1.proy-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8",
+          "url": "http://138.59.227.20:8000/play/a05u/index.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36"
+            "User-Agent": "Mozilla/5.0"
           }
         },
         {
-          "url": "http://45.238.54.67:8000/play/a03g/index.m3u8",
+          "url": "https://g1.proy-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8",
           "headers": {
-            "User-Agent": "Mozilla/5.0"
+            "User-Agent": "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36"
           }
         },
         {
