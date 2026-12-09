@@ -107,21 +107,15 @@
       "nombre": "A24",
       "tvg_id": "A24.ar",
       "categoria": "Argentina TV",
-      "url": "http://45.238.54.67:8000/play/a03g/index.m3u8",
-      "user_agent": "Mozilla/5.0",
-      "verificacion": "2026-12-09: usuario reporta que 138.59.227.20 y g1.proy-hor no reproducen. Se promueve 45.238.54.67 a principal para prueba en TV FULL PRO, sin verificar reproducción ni autorización de distribución. Se conservan las otras fuentes y la original como último respaldo.",
+      "url": "https://g3.mc-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8?sense=true",
+      "user_agent": "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36",
+      "verificacion": "2026-12-09: usuario reporta fallo de las tres alternativas previas (138.59.227.20, g1.proy-hor y 45.238.54.67); se retiran a petición del usuario. Se incorporan dos candidatas HLS Edge Access encontradas en repositorios públicos, sin verificación de reproducción ni autorización de distribución. Se conserva la fuente original como último respaldo. Pendiente prueba TV Box.",
       "categoria_original": "Noticias Argentina",
       "pais": "Argentina",
       "logo": "https://i.postimg.cc/VL2YNmHh/images-q-tbn-ANd9Gc-T8yf-XBu-Qmon9WVy3ETX9fuq0w4U8Hvq391YA-s.png",
       "backups": [
         {
-          "url": "http://138.59.227.20:8000/play/a05u/index.m3u8",
-          "headers": {
-            "User-Agent": "Mozilla/5.0"
-          }
-        },
-        {
-          "url": "https://g1.proy-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8",
+          "url": "https://g4.vxral-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/a24-100056_360p.m3u8",
           "headers": {
             "User-Agent": "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36"
           }

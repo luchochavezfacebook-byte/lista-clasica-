@@ -846,11 +846,10 @@ https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8
 https://panel.host-live.com:19360/cn247tv/cn247tv.m3u8
 
 #EXTINF:-1 tvg-id="A24.ar" tvg-name="A24" tvg-logo="https://i.postimg.cc/VL2YNmHh/images-q-tbn-ANd9Gc-T8yf-XBu-Qmon9WVy3ETX9fuq0w4U8Hvq391YA-s.png" group-title="Noticias",A24
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXT-X-TVFULL-BACKUP:{"url":"http://138.59.227.20:8000/play/a05u/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
-#EXT-X-TVFULL-BACKUP:{"url":"https://g1.proy-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8","headers":{"User-Agent":"Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36"}}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
+#EXT-X-TVFULL-BACKUP:{"url":"https://g4.vxral-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/a24-100056_360p.m3u8","headers":{"User-Agent":"Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36"}}
 #EXT-X-TVFULL-BACKUP:{"url":"https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true","headers":{"User-Agent":"Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36"}}
-http://45.238.54.67:8000/play/a03g/index.m3u8
+https://g3.mc-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8?sense=true
 
 #EXTINF:-1 tvg-id="MundoTV.0002" tvg-name="Aire de Santa Fe" tvg-logo="https://i.imgur.com/60vSWW0.png" group-title="Noticias",Aire de Santa Fe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
