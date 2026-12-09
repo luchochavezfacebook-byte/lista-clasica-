@@ -19,6 +19,9 @@ https://www.youtube.com/channel/UCFgk2Q2mVO1BklRQhSv6p0w/live
 #EXTINF:-1 tvg-id="Canal26.ar" tvg-name="Canal 26" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/canal-26-4f67ff.png" group-title="Noticias Argentina" tvfull-player="youtube" tvfull-youtube-channel="UCrpMfcQNog595v5gAS-oUsQ" tvfull-youtube-video-alt="iaooxPL8G_I" tvfull-horario="24h",Canal 26
 https://www.youtube.com/channel/UCrpMfcQNog595v5gAS-oUsQ/live
 
+#EXTINF:-1 tvg-id="CanalE.ar" tvg-name="Canal E" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/canal-e-cd34e8.png" group-title="Noticias Argentina" tvfull-player="youtube" tvfull-youtube-channel="UCW53kA_WXKWVxJbpHrTOBfw" tvfull-horario="programado",Canal E
+https://www.youtube.com/channel/UCW53kA_WXKWVxJbpHrTOBfw/live
+
 #EXTINF:-1 tvg-id="CronicaTV.ar" tvg-name="Crónica TV" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/cronica-tv-4b6baa.png" group-title="Noticias Argentina" tvfull-player="youtube" tvfull-youtube-channel="UCT7KFGv6s2a-rh2Jq8ZdM1g" tvfull-horario="24h",Crónica TV
 https://www.youtube.com/channel/UCT7KFGv6s2a-rh2Jq8ZdM1g/live
 
@@ -40,20 +43,44 @@ https://www.youtube.com/channel/UCj6PcyLvpnIRT_2W_mwa9Aw/live
 #EXTINF:-1 tvg-id="TVPublica.ar" tvg-name="TV Pública (Canal Siete)" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/tv-publica-77adf8.png" group-title="Noticias Argentina" tvfull-player="youtube" tvfull-youtube-video="4P8uIpjkSR0" tvfull-horario="24h",TV Pública (Canal Siete)
 https://www.youtube.com/watch?v=4P8uIpjkSR0
 
+#EXTINF:-1 tvg-id="Canal10Cordoba.ar" tvg-name="Canal 10 Córdoba" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/10-cordoba-54d6f6.png" group-title="TV Regional Argentina" tvfull-player="youtube" tvfull-youtube-channel="UCUzonpa3XKurQVycdMY70XQ" tvfull-horario="programado",Canal 10 Córdoba
+https://www.youtube.com/channel/UCUzonpa3XKurQVycdMY70XQ/live
+
 #EXTINF:-1 tvg-id="Canal10Tucuman.ar" tvg-name="Canal 10 Tucumán" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/10-tucuman-5260c2.png" group-title="TV Regional Argentina" tvfull-player="youtube" tvfull-youtube-channel="UCRlakPhec4-k3vkBeyWBojg" tvfull-horario="programado",Canal 10 Tucumán
 https://www.youtube.com/channel/UCRlakPhec4-k3vkBeyWBojg/live
+
+#EXTINF:-1 tvg-id="CanalCiudad.ar" tvg-name="Canal de la Ciudad" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/canal-de-la-ciudad-29a7b9.png" group-title="TV Regional Argentina" tvfull-player="youtube" tvfull-youtube-channel="UCOV_Vx1baZJY9Tfvgm-UI3w" tvfull-horario="programado",Canal de la Ciudad
+https://www.youtube.com/channel/UCOV_Vx1baZJY9Tfvgm-UI3w/live
+
+#EXTINF:-1 tvg-id="CanalRural.ar" tvg-name="Canal Rural" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/canal-rural-91f82e.webp" group-title="TV Regional Argentina" tvfull-player="youtube" tvfull-youtube-channel="UCPumJ2ayrr-JDsA9JDCUDDQ" tvfull-horario="programado",Canal Rural
+https://www.youtube.com/channel/UCPumJ2ayrr-JDsA9JDCUDDQ/live
 
 #EXTINF:-1 tvg-id="ElDoce.ar" tvg-name="El Doce (Córdoba)" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/el-doce-a3a772.png" group-title="TV Regional Argentina" tvfull-player="youtube" tvfull-youtube-channel="UCiaePeoCqpU8hBHiNrgkzrA" tvfull-youtube-video-alt="nndzeKDSjuc" tvfull-horario="24h",El Doce (Córdoba)
 https://www.youtube.com/channel/UCiaePeoCqpU8hBHiNrgkzrA/live
 
+#EXTINF:-1 tvg-id="ElOchoTucuman.ar" tvg-name="El Ocho (Tucumán)" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/el-ocho-tv-tucuman-5344a7.png" group-title="TV Regional Argentina" tvfull-player="youtube" tvfull-youtube-channel="UCYozHHDnLnQs2yc2k3t8cPA" tvfull-horario="programado",El Ocho (Tucumán)
+https://www.youtube.com/channel/UCYozHHDnLnQs2yc2k3t8cPA/live
+
 #EXTINF:-1 tvg-id="ElOnceTV.ar" tvg-name="El Once TV (Salta)" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/el-once-tv-d22104.png" group-title="TV Regional Argentina" tvfull-player="youtube" tvfull-youtube-video="6v6iCX_2WDA" tvfull-horario="24h",El Once TV (Salta)
 https://www.youtube.com/watch?v=6v6iCX_2WDA
+
+#EXTINF:-1 tvg-id="ElSieteMendoza.ar" tvg-name="El Siete (Mendoza)" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/el-siete-tv-8204b2.png" group-title="TV Regional Argentina" tvfull-player="youtube" tvfull-youtube-channel="UC64ZNqX0FQHabP8iIkmnR3A" tvfull-horario="24h",El Siete (Mendoza)
+https://www.youtube.com/channel/UC64ZNqX0FQHabP8iIkmnR3A/live
+
+#EXTINF:-1 tvg-id="ElTresRosario.ar" tvg-name="El Tres (Rosario)" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/canal-3-rosario-fce95e.png" group-title="TV Regional Argentina" tvfull-player="youtube" tvfull-youtube-channel="UCW1sJwBOGgPhSPXJ-6pjF6w" tvfull-horario="programado",El Tres (Rosario)
+https://www.youtube.com/channel/UCW1sJwBOGgPhSPXJ-6pjF6w/live
+
+#EXTINF:-1 tvg-id="DeporTV.ar" tvg-name="DeporTV" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/deportv-978459.png" group-title="Deportes" tvfull-player="youtube" tvfull-youtube-channel="UCSmh3DFxBwFurMttT60PQ1g" tvfull-horario="programado",DeporTV
+https://www.youtube.com/channel/UCSmh3DFxBwFurMttT60PQ1g/live
 
 #EXTINF:-1 tvg-id="SectaDeportiva.ar" tvg-name="Secta Deportiva" tvg-logo="https://yt3.ggpht.com/-BAWzIWyvVpzrzV2h6gS_vMoi2Bw_m3nBfKEZZSgylO492TkzO9WmauJGd2Sa6aWwuEs9TSO6g=s240-c-k-c0x00ffffff-no-rj" group-title="Deportes" tvfull-player="youtube" tvfull-youtube-channel="UCBPasXWxj1DYJLqZktw_UWg" tvfull-horario="programado",Secta Deportiva
 https://www.youtube.com/channel/UCBPasXWxj1DYJLqZktw_UWg/live
 
 #EXTINF:-1 tvg-id="TyCSports.ar" tvg-name="TyC Sports" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/tyc-sports-6d219d.png" group-title="Deportes" tvfull-player="youtube" tvfull-youtube-channel="UC72ZaBKI-Bo5fjmWEYonhJw" tvfull-horario="programado",TyC Sports
 https://www.youtube.com/channel/UC72ZaBKI-Bo5fjmWEYonhJw/live
+
+#EXTINF:-1 tvg-id="AireSantaFe.ar" tvg-name="Aire de Santa Fe" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/aire-de-santa-fe-ef210b.png" group-title="Streaming, radio y música" tvfull-player="youtube" tvfull-youtube-channel="UCr7TYJVXSe3_rVILo-F8Xhg" tvfull-horario="programado",Aire de Santa Fe
+https://www.youtube.com/channel/UCr7TYJVXSe3_rVILo-F8Xhg/live
 
 #EXTINF:-1 tvg-id="CarnavalStream.ar" tvg-name="Carnaval Stream" tvg-logo="https://i.ytimg.com/vi/ovgf9TRgGfo/hqdefault.jpg" group-title="Streaming, radio y música" tvfull-player="youtube" tvfull-youtube-channel="UCRtgbxUH456ox51IswIQgZQ" tvfull-youtube-video-alt="ovgf9TRgGfo" tvfull-horario="programado",Carnaval Stream
 https://www.youtube.com/channel/UCRtgbxUH456ox51IswIQgZQ/live

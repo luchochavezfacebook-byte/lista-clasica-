@@ -58,8 +58,12 @@
       "tvg_id": "ElOchoTucuman.ar",
       "categoria": "TV Regional Argentina",
       "tipo": "youtube_live",
-      "url_permanente": "https://www.youtube.com/@elochotuc/live",
-      "horario": "programado"
+      "url_permanente": "https://www.youtube.com/channel/UCYozHHDnLnQs2yc2k3t8cPA/live",
+      "horario": "programado",
+      "channel_id": "UCYozHHDnLnQs2yc2k3t8cPA",
+      "fuente_channel_id": "https://www.youtube.com/channel/UCYozHHDnLnQs2yc2k3t8cPA",
+      "logo": "https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/el-ocho-tv-tucuman-5344a7.png",
+      "nota": "Canal oficial identificado el 09/12/2026. Disponibilidad e inserción verificadas por el reproductor al solicitar la emisión; no se garantiza señal continua."
     },
     {
       "nombre": "Canal 10 Tucumán",
@@ -518,6 +522,102 @@
       "channel_id": "UCHc3el42hXKKhjs_1vzWk9A",
       "video_alternativo": "ja--SOQTmss",
       "fuente_channel_id": "https://vidiq.com/youtube-stats/channel/@telefe/"
+    },
+    {
+      "nombre": "Canal 10 Córdoba",
+      "tvg_id": "Canal10Cordoba.ar",
+      "categoria": "TV Regional Argentina",
+      "tipo": "youtube_live",
+      "url_permanente": "https://www.youtube.com/channel/UCUzonpa3XKurQVycdMY70XQ/live",
+      "horario": "programado",
+      "channel_id": "UCUzonpa3XKurQVycdMY70XQ",
+      "fuente_channel_id": "https://www.youtube.com/channel/UCUzonpa3XKurQVycdMY70XQ",
+      "logo": "https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/10-cordoba-54d6f6.png",
+      "nota": "Canal oficial identificado el 09/12/2026. Disponibilidad e inserción verificadas por el reproductor al solicitar la emisión; no se garantiza señal continua."
+    },
+    {
+      "nombre": "El Siete (Mendoza)",
+      "tvg_id": "ElSieteMendoza.ar",
+      "categoria": "TV Regional Argentina",
+      "tipo": "youtube_live",
+      "url_permanente": "https://www.youtube.com/channel/UC64ZNqX0FQHabP8iIkmnR3A/live",
+      "horario": "24h",
+      "channel_id": "UC64ZNqX0FQHabP8iIkmnR3A",
+      "fuente_channel_id": "https://www.youtube.com/channel/UC64ZNqX0FQHabP8iIkmnR3A",
+      "logo": "https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/el-siete-tv-8204b2.png",
+      "nota": "Canal oficial identificado el 09/12/2026. Disponibilidad e inserción verificadas por el reproductor al solicitar la emisión; no se garantiza señal continua."
+    },
+    {
+      "nombre": "Canal de la Ciudad",
+      "tvg_id": "CanalCiudad.ar",
+      "categoria": "TV Regional Argentina",
+      "tipo": "youtube_live",
+      "url_permanente": "https://www.youtube.com/channel/UCOV_Vx1baZJY9Tfvgm-UI3w/live",
+      "horario": "programado",
+      "channel_id": "UCOV_Vx1baZJY9Tfvgm-UI3w",
+      "fuente_channel_id": "https://www.youtube.com/channel/UCOV_Vx1baZJY9Tfvgm-UI3w",
+      "logo": "https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/canal-de-la-ciudad-29a7b9.png",
+      "nota": "Canal oficial identificado el 09/12/2026. Disponibilidad e inserción verificadas por el reproductor al solicitar la emisión; no se garantiza señal continua."
+    },
+    {
+      "nombre": "Aire de Santa Fe",
+      "tvg_id": "AireSantaFe.ar",
+      "categoria": "Streaming, radio y música",
+      "tipo": "youtube_live",
+      "url_permanente": "https://www.youtube.com/channel/UCr7TYJVXSe3_rVILo-F8Xhg/live",
+      "horario": "programado",
+      "channel_id": "UCr7TYJVXSe3_rVILo-F8Xhg",
+      "fuente_channel_id": "https://www.youtube.com/channel/UCr7TYJVXSe3_rVILo-F8Xhg",
+      "logo": "https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/aire-de-santa-fe-ef210b.png",
+      "nota": "Canal oficial identificado el 09/12/2026. Disponibilidad e inserción verificadas por el reproductor al solicitar la emisión; no se garantiza señal continua."
+    },
+    {
+      "nombre": "El Tres (Rosario)",
+      "tvg_id": "ElTresRosario.ar",
+      "categoria": "TV Regional Argentina",
+      "tipo": "youtube_live",
+      "url_permanente": "https://www.youtube.com/channel/UCW1sJwBOGgPhSPXJ-6pjF6w/live",
+      "horario": "programado",
+      "channel_id": "UCW1sJwBOGgPhSPXJ-6pjF6w",
+      "fuente_channel_id": "https://www.youtube.com/channel/UCW1sJwBOGgPhSPXJ-6pjF6w",
+      "logo": "https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/canal-3-rosario-fce95e.png",
+      "nota": "Canal oficial identificado el 09/12/2026. Disponibilidad e inserción verificadas por el reproductor al solicitar la emisión; no se garantiza señal continua."
+    },
+    {
+      "nombre": "Canal Rural",
+      "tvg_id": "CanalRural.ar",
+      "categoria": "TV Regional Argentina",
+      "tipo": "youtube_live",
+      "url_permanente": "https://www.youtube.com/channel/UCPumJ2ayrr-JDsA9JDCUDDQ/live",
+      "horario": "programado",
+      "channel_id": "UCPumJ2ayrr-JDsA9JDCUDDQ",
+      "fuente_channel_id": "https://www.youtube.com/channel/UCPumJ2ayrr-JDsA9JDCUDDQ",
+      "logo": "https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/canal-rural-91f82e.webp",
+      "nota": "Canal oficial identificado el 09/12/2026. Disponibilidad e inserción verificadas por el reproductor al solicitar la emisión; no se garantiza señal continua."
+    },
+    {
+      "nombre": "Canal E",
+      "tvg_id": "CanalE.ar",
+      "categoria": "Noticias Argentina",
+      "tipo": "youtube_live",
+      "url_permanente": "https://www.youtube.com/channel/UCW53kA_WXKWVxJbpHrTOBfw/live",
+      "horario": "programado",
+      "channel_id": "UCW53kA_WXKWVxJbpHrTOBfw",
+      "fuente_channel_id": "https://www.youtube.com/channel/UCW53kA_WXKWVxJbpHrTOBfw",
+      "logo": "https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/canal-e-cd34e8.png",
+      "nota": "Canal oficial identificado el 09/12/2026. Disponibilidad e inserción verificadas por el reproductor al solicitar la emisión; no se garantiza señal continua."
+    },
+    {
+      "nombre": "DeporTV",
+      "tvg_id": "DeporTV.ar",
+      "categoria": "Deportes",
+      "tipo": "youtube_live",
+      "url_permanente": "https://www.youtube.com/channel/UCSmh3DFxBwFurMttT60PQ1g/live",
+      "horario": "programado",
+      "channel_id": "UCSmh3DFxBwFurMttT60PQ1g",
+      "fuente_channel_id": "https://www.youtube.com/channel/UCSmh3DFxBwFurMttT60PQ1g",
+      "logo": "https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/deportv-978459.png",
+      "nota": "Canal oficial identificado el 09/12/2026. Disponibilidad e inserción verificadas por el reproductor al solicitar la emisión; no se garantiza señal continua."
     }
   ],
   "fecha": "2026-11-11"
