@@ -23,6 +23,7 @@ ORDEN_CATEGORIAS = [
     'Deportes',
     'Streaming, radio y música',
     'Internacionales',
+    'Entretenimiento',
 ]
 
 

@@ -49,6 +49,9 @@ https://www.youtube.com/channel/UCUzonpa3XKurQVycdMY70XQ/live
 #EXTINF:-1 tvg-id="Canal10Tucuman.ar" tvg-name="Canal 10 Tucumán" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/10-tucuman-5260c2.png" group-title="TV Regional Argentina" tvfull-player="youtube" tvfull-youtube-channel="UCRlakPhec4-k3vkBeyWBojg" tvfull-horario="programado",Canal 10 Tucumán
 https://www.youtube.com/channel/UCRlakPhec4-k3vkBeyWBojg/live
 
+#EXTINF:-1 tvg-id="Canal4Jujuy.ar" tvg-name="Canal 4 Jujuy" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/canal-4-jujuy-93d6f5.png" group-title="TV Regional Argentina" tvfull-player="youtube" tvfull-youtube-channel="UCD4OTQquAFMT8DinS4U9J7A" tvfull-horario="programado",Canal 4 Jujuy
+https://www.youtube.com/channel/UCD4OTQquAFMT8DinS4U9J7A/live
+
 #EXTINF:-1 tvg-id="CanalCiudad.ar" tvg-name="Canal de la Ciudad" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/canal-de-la-ciudad-29a7b9.png" group-title="TV Regional Argentina" tvfull-player="youtube" tvfull-youtube-channel="UCOV_Vx1baZJY9Tfvgm-UI3w" tvfull-horario="programado",Canal de la Ciudad
 https://www.youtube.com/channel/UCOV_Vx1baZJY9Tfvgm-UI3w/live
 
@@ -82,11 +85,29 @@ https://www.youtube.com/channel/UC72ZaBKI-Bo5fjmWEYonhJw/live
 #EXTINF:-1 tvg-id="AireSantaFe.ar" tvg-name="Aire de Santa Fe" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/aire-de-santa-fe-ef210b.png" group-title="Streaming, radio y música" tvfull-player="youtube" tvfull-youtube-channel="UCr7TYJVXSe3_rVILo-F8Xhg" tvfull-horario="programado",Aire de Santa Fe
 https://www.youtube.com/channel/UCr7TYJVXSe3_rVILo-F8Xhg/live
 
+#EXTINF:-1 tvg-id="Blender.ar" tvg-name="BLENDER" tvg-logo="https://yt3.ggpht.com/tBdBRaUAwJLA8vz_HzQ57nH0BFX0dIbMn3NzkH3bmpf_X7VBXUqnkGnUrMTk0khZJ_x43JKk=s240-c-k-c0x00ffffff-no-rj" group-title="Streaming, radio y música" tvfull-player="youtube" tvfull-youtube-channel="UC6pJGaMdx5Ter_8zYbLoRgA" tvfull-horario="programado",BLENDER
+https://www.youtube.com/channel/UC6pJGaMdx5Ter_8zYbLoRgA/live
+
+#EXTINF:-1 tvg-id="Cadena3.ar" tvg-name="Cadena 3" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Cadena3.jpg" group-title="Streaming, radio y música" tvfull-player="youtube" tvfull-youtube-channel="UCNxohbqfDp8YxW_Mji2XMHA" tvfull-horario="programado",Cadena 3
+https://www.youtube.com/channel/UCNxohbqfDp8YxW_Mji2XMHA/live
+
 #EXTINF:-1 tvg-id="CarnavalStream.ar" tvg-name="Carnaval Stream" tvg-logo="https://i.ytimg.com/vi/ovgf9TRgGfo/hqdefault.jpg" group-title="Streaming, radio y música" tvfull-player="youtube" tvfull-youtube-channel="UCRtgbxUH456ox51IswIQgZQ" tvfull-youtube-video-alt="ovgf9TRgGfo" tvfull-horario="programado",Carnaval Stream
 https://www.youtube.com/channel/UCRtgbxUH456ox51IswIQgZQ/live
 
+#EXTINF:-1 tvg-id="Futurock.ar" tvg-name="Futurock FM" tvg-logo="https://yt3.ggpht.com/u_SiynOY7vgl_Xg3FgcmEZ8Yb_EZEcWGeKRdoCRvYUNzp5khogsWvm1v9QfLXFzAejjKsBDp=s240-c-k-c0x00ffffff-no-rj" group-title="Streaming, radio y música" tvfull-player="youtube" tvfull-youtube-channel="UCgn6r0aGRBnEQm02tE_jzbw" tvfull-horario="programado",Futurock FM
+https://www.youtube.com/channel/UCgn6r0aGRBnEQm02tE_jzbw/live
+
+#EXTINF:-1 tvg-id="Gelatina.ar" tvg-name="GELATINA" tvg-logo="https://yt3.ggpht.com/PGzEzh1eEwRjML1uhY2lgUzr8G4r5mKqQUMesXEYY8vcvKQkLhHeeQrFbi_nSA3hhGN_-t-1Gg=s240-c-k-c0x00ffffff-no-rj" group-title="Streaming, radio y música" tvfull-player="youtube" tvfull-youtube-channel="UCWSfXECGo1qK_H7SXRaUSMg" tvfull-horario="programado",GELATINA
+https://www.youtube.com/channel/UCWSfXECGo1qK_H7SXRaUSMg/live
+
 #EXTINF:-1 tvg-id="LuzuTV.ar" tvg-name="LUZU TV" tvg-logo="https://yt3.ggpht.com/ytc/AIdro_lknWNjGUZv72Le-6lRXKP4vViQ7vylxpiOi7sme0fR0gM=s240-c-k-c0x00ffffff-no-rj" group-title="Streaming, radio y música" tvfull-player="youtube" tvfull-youtube-channel="UCTHaNTsP7hsVgBxARZTuajw" tvfull-horario="programado",LUZU TV
 https://www.youtube.com/channel/UCTHaNTsP7hsVgBxARZTuajw/live
+
+#EXTINF:-1 tvg-id="NeuraMedia.ar" tvg-name="Neura Media" tvg-logo="https://yt3.ggpht.com/YVrj6aaBeWvWJ8E5U_FLAOpRwKSltszFkQOYv-W8N4NMtNsmJTXzea5wQBtE--I2F2nDBFPr=s240-c-k-c0x00ffffff-no-rj" group-title="Streaming, radio y música" tvfull-player="youtube" tvfull-youtube-channel="UC-40U87JsevMIMn7PMw4jPw" tvfull-horario="programado",Neura Media
+https://www.youtube.com/channel/UC-40U87JsevMIMn7PMw4jPw/live
+
+#EXTINF:-1 tvg-id="Olga.ar" tvg-name="OLGA" tvg-logo="https://yt3.ggpht.com/D4kn5IQBl9r2r-B03hGiUKXtO1xq59lh5F1ARe5UnngDI3TH3LIW6liz2nidzy8NAhKW-wucig=s240-c-k-c0x00ffffff-no-rj" group-title="Streaming, radio y música" tvfull-player="youtube" tvfull-youtube-channel="UC7mJ2EDXFomeDIRFu5FtEbA" tvfull-horario="programado",OLGA
+https://www.youtube.com/channel/UC7mJ2EDXFomeDIRFu5FtEbA/live
 
 #EXTINF:-1 tvg-id="QuieroMusica.ar" tvg-name="Quiero Música TV" tvg-logo="https://raw.githubusercontent.com/tvboxram27-star/tv-online/main/logos/Logos/Quiero.png" group-title="Streaming, radio y música" tvfull-player="youtube" tvfull-youtube-video="vGNglKWqwcQ" tvfull-horario="24h",Quiero Música TV
 https://www.youtube.com/watch?v=vGNglKWqwcQ
@@ -114,3 +135,9 @@ https://www.youtube.com/channel/UCT4Jg8h03dD0iN3Pb5L0PMA/live
 
 #EXTINF:-1 tvg-id="Multimedios.mx" tvg-name="Multimedios (México)" tvg-logo="https://i.imgur.com/4IGzNdq.png" group-title="Internacionales" tvfull-player="youtube" tvfull-youtube-video="SM864ZgPpG8" tvfull-horario="24h",Multimedios (México)
 https://www.youtube.com/watch?v=SM864ZgPpG8
+
+#EXTINF:-1 tvg-id="ElChavoDel8.mx" tvg-name="El Chavo del 8" tvg-logo="https://yt3.ggpht.com/nzf1dX4rj_h4D67bsp670kY3dQiLWaw_amNQ_N5sH5bzsUkwId4xhfOUjrdhST5yaTJCRxAikA=s240-c-k-c0x00ffffff-no-rj" group-title="Entretenimiento" tvfull-player="youtube" tvfull-youtube-channel="UCh5MQwi8K56I453DeQ3erDw" tvfull-youtube-video-alt="fy_fYd3ZwPE" tvfull-horario="programado",El Chavo del 8
+https://www.youtube.com/channel/UCh5MQwi8K56I453DeQ3erDw/live
+
+#EXTINF:-1 tvg-id="ElReinoInfantilLive.ar" tvg-name="El Reino Infantil LIVE" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/El_Reino_Infantil_Logo.png" group-title="Entretenimiento" tvfull-player="youtube" tvfull-youtube-channel="UCIvZt-Vuvk9MuCWxiSQyyuw" tvfull-horario="24h",El Reino Infantil LIVE
+https://www.youtube.com/channel/UCIvZt-Vuvk9MuCWxiSQyyuw/live

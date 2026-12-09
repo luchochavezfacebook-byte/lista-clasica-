@@ -228,27 +228,36 @@
       "tvg_id": "Olga.ar",
       "categoria": "Streaming, radio y música",
       "tipo": "youtube_live",
-      "url_permanente": "https://www.youtube.com/@olgaenvivo_/live",
-      "nota": "Referencia oficial de YouTube. No es M3U8: requiere cliente YouTube y emisión activa.",
-      "horario": "programado"
+      "url_permanente": "https://www.youtube.com/channel/UC7mJ2EDXFomeDIRFu5FtEbA/live",
+      "nota": "Canal oficial identificado el 09/12/2026. Disponibilidad e inserción sujetas a verificación de la emisión.",
+      "horario": "programado",
+      "channel_id": "UC7mJ2EDXFomeDIRFu5FtEbA",
+      "fuente_channel_id": "https://www.youtube.com/channel/UC7mJ2EDXFomeDIRFu5FtEbA",
+      "logo": "https://yt3.ggpht.com/D4kn5IQBl9r2r-B03hGiUKXtO1xq59lh5F1ARe5UnngDI3TH3LIW6liz2nidzy8NAhKW-wucig=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "nombre": "BLENDER",
       "tvg_id": "Blender.ar",
       "categoria": "Streaming, radio y música",
       "tipo": "youtube_live",
-      "url_permanente": "https://www.youtube.com/@estoesblender/live",
-      "nota": "Referencia oficial de YouTube. No es M3U8: requiere cliente YouTube y emisión activa.",
-      "horario": "programado"
+      "url_permanente": "https://www.youtube.com/channel/UC6pJGaMdx5Ter_8zYbLoRgA/live",
+      "nota": "Canal oficial identificado el 09/12/2026. Disponibilidad e inserción sujetas a verificación de la emisión.",
+      "horario": "programado",
+      "channel_id": "UC6pJGaMdx5Ter_8zYbLoRgA",
+      "fuente_channel_id": "https://www.youtube.com/channel/UC6pJGaMdx5Ter_8zYbLoRgA",
+      "logo": "https://yt3.ggpht.com/tBdBRaUAwJLA8vz_HzQ57nH0BFX0dIbMn3NzkH3bmpf_X7VBXUqnkGnUrMTk0khZJ_x43JKk=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "nombre": "GELATINA",
       "tvg_id": "Gelatina.ar",
       "categoria": "Streaming, radio y música",
       "tipo": "youtube_live",
-      "url_permanente": "https://www.youtube.com/@somosgelatina/live",
-      "nota": "Referencia oficial de YouTube. No es M3U8: requiere cliente YouTube y emisión activa.",
-      "horario": "programado"
+      "url_permanente": "https://www.youtube.com/channel/UCWSfXECGo1qK_H7SXRaUSMg/live",
+      "nota": "Canal oficial identificado el 09/12/2026. Disponibilidad e inserción sujetas a verificación de la emisión.",
+      "horario": "programado",
+      "channel_id": "UCWSfXECGo1qK_H7SXRaUSMg",
+      "fuente_channel_id": "https://www.youtube.com/channel/UCWSfXECGo1qK_H7SXRaUSMg",
+      "logo": "https://yt3.ggpht.com/PGzEzh1eEwRjML1uhY2lgUzr8G4r5mKqQUMesXEYY8vcvKQkLhHeeQrFbi_nSA3hhGN_-t-1Gg=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "nombre": "Vorterix",
@@ -276,9 +285,12 @@
       "tvg_id": "Futurock.ar",
       "categoria": "Streaming, radio y música",
       "tipo": "youtube_live",
-      "url_permanente": "https://www.youtube.com/@futurock/live",
-      "nota": "Referencia oficial de YouTube. No es M3U8: requiere cliente YouTube y emisión activa.",
-      "horario": "programado"
+      "url_permanente": "https://www.youtube.com/channel/UCgn6r0aGRBnEQm02tE_jzbw/live",
+      "nota": "Canal oficial identificado el 09/12/2026. Disponibilidad e inserción sujetas a verificación de la emisión.",
+      "horario": "programado",
+      "channel_id": "UCgn6r0aGRBnEQm02tE_jzbw",
+      "fuente_channel_id": "https://www.youtube.com/channel/UCgn6r0aGRBnEQm02tE_jzbw",
+      "logo": "https://yt3.ggpht.com/u_SiynOY7vgl_Xg3FgcmEZ8Yb_EZEcWGeKRdoCRvYUNzp5khogsWvm1v9QfLXFzAejjKsBDp=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "nombre": "AZZ Streaming",
@@ -294,9 +306,12 @@
       "tvg_id": "NeuraMedia.ar",
       "categoria": "Streaming, radio y música",
       "tipo": "youtube_live",
-      "url_permanente": "https://www.youtube.com/@NeuraMedia/live",
-      "nota": "Referencia oficial de YouTube. No es M3U8: requiere cliente YouTube y emisión activa.",
-      "horario": "programado"
+      "url_permanente": "https://www.youtube.com/channel/UC-40U87JsevMIMn7PMw4jPw/live",
+      "nota": "Canal oficial identificado el 09/12/2026. Disponibilidad e inserción sujetas a verificación de la emisión.",
+      "horario": "programado",
+      "channel_id": "UC-40U87JsevMIMn7PMw4jPw",
+      "fuente_channel_id": "https://www.youtube.com/channel/UC-40U87JsevMIMn7PMw4jPw",
+      "logo": "https://yt3.ggpht.com/YVrj6aaBeWvWJ8E5U_FLAOpRwKSltszFkQOYv-W8N4NMtNsmJTXzea5wQBtE--I2F2nDBFPr=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "nombre": "Carajo Stream",
@@ -378,9 +393,12 @@
       "tvg_id": "Cadena3.ar",
       "categoria": "Streaming, radio y música",
       "tipo": "youtube_live",
-      "url_permanente": "https://www.youtube.com/@cadena3/live",
+      "url_permanente": "https://www.youtube.com/channel/UCNxohbqfDp8YxW_Mji2XMHA/live",
       "horario": "programado",
-      "nota": "Su web incluye el vivo de YouTube. Falta channel_id."
+      "nota": "Canal oficial identificado el 09/12/2026. Disponibilidad e inserción sujetas a verificación de la emisión.",
+      "channel_id": "UCNxohbqfDp8YxW_Mji2XMHA",
+      "fuente_channel_id": "https://www.youtube.com/channel/UCNxohbqfDp8YxW_Mji2XMHA",
+      "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/Logo_Cadena3.jpg"
     },
     {
       "nombre": "El Destape",
@@ -618,6 +636,43 @@
       "fuente_channel_id": "https://www.youtube.com/channel/UCSmh3DFxBwFurMttT60PQ1g",
       "logo": "https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/deportv-978459.png",
       "nota": "Canal oficial identificado el 09/12/2026. Disponibilidad e inserción verificadas por el reproductor al solicitar la emisión; no se garantiza señal continua."
+    },
+    {
+      "nombre": "El Chavo del 8",
+      "tvg_id": "ElChavoDel8.mx",
+      "categoria": "Entretenimiento",
+      "tipo": "youtube_live",
+      "url_permanente": "https://www.youtube.com/channel/UCh5MQwi8K56I453DeQ3erDw/live",
+      "horario": "programado",
+      "channel_id": "UCh5MQwi8K56I453DeQ3erDw",
+      "fuente_channel_id": "https://www.youtube.com/channel/UCh5MQwi8K56I453DeQ3erDw",
+      "logo": "https://yt3.ggpht.com/nzf1dX4rj_h4D67bsp670kY3dQiLWaw_amNQ_N5sH5bzsUkwId4xhfOUjrdhST5yaTJCRxAikA=s240-c-k-c0x00ffffff-no-rj",
+      "nota": "Canal oficial de El Chavo del 8; enlace solicitado como respaldo. Se reproduce únicamente mientras YouTube confirme que la emisión está en vivo.",
+      "video_alternativo": "fy_fYd3ZwPE"
+    },
+    {
+      "nombre": "El Reino Infantil LIVE",
+      "tvg_id": "ElReinoInfantilLive.ar",
+      "categoria": "Entretenimiento",
+      "tipo": "youtube_live",
+      "url_permanente": "https://www.youtube.com/channel/UCIvZt-Vuvk9MuCWxiSQyyuw/live",
+      "horario": "24h",
+      "channel_id": "UCIvZt-Vuvk9MuCWxiSQyyuw",
+      "fuente_channel_id": "https://www.youtube.com/channel/UCIvZt-Vuvk9MuCWxiSQyyuw",
+      "logo": "https://commons.wikimedia.org/wiki/Special:FilePath/El_Reino_Infantil_Logo.png",
+      "nota": "Canal oficial identificado el 09/12/2026. Disponibilidad e inserción sujetas a verificación de la emisión."
+    },
+    {
+      "nombre": "Canal 4 Jujuy",
+      "tvg_id": "Canal4Jujuy.ar",
+      "categoria": "TV Regional Argentina",
+      "tipo": "youtube_live",
+      "url_permanente": "https://www.youtube.com/channel/UCD4OTQquAFMT8DinS4U9J7A/live",
+      "horario": "programado",
+      "channel_id": "UCD4OTQquAFMT8DinS4U9J7A",
+      "fuente_channel_id": "https://www.youtube.com/channel/UCD4OTQquAFMT8DinS4U9J7A",
+      "logo": "https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/canal-4-jujuy-93d6f5.png",
+      "nota": "Canal oficial identificado el 09/12/2026. Disponibilidad e inserción sujetas a verificación de la emisión."
     }
   ],
   "fecha": "2026-11-11"
