@@ -107,12 +107,32 @@
       "nombre": "A24 - América 24 (prueba)",
       "tvg_id": "A24.ar",
       "categoria": "Argentina TV",
-      "url": "https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true",
-      "user_agent": "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36",
-      "verificacion": "Candidata HLS encontrada en iptv-org 2026-10-27. NO verificada en TV FULL PRO ni conectividad real; requiere User-Agent Android; probar en TV Box.",
+      "url": "http://138.59.227.20:8000/play/a05u/index.m3u8",
+      "user_agent": "Mozilla/5.0",
+      "verificacion": "2026-12-09: usuario reporta que la fuente anterior no reproduce. Tres candidatas públicas encontradas en repositorios GitHub; reproducción, continuidad y autorización de distribución no verificadas. Fuente anterior conservada como último respaldo; prueba en TV Box pendiente.",
       "categoria_original": "Noticias Argentina",
       "pais": "Argentina",
-      "logo": "https://i.postimg.cc/VL2YNmHh/images-q-tbn-ANd9Gc-T8yf-XBu-Qmon9WVy3ETX9fuq0w4U8Hvq391YA-s.png"
+      "logo": "https://i.postimg.cc/VL2YNmHh/images-q-tbn-ANd9Gc-T8yf-XBu-Qmon9WVy3ETX9fuq0w4U8Hvq391YA-s.png",
+      "backups": [
+        {
+          "url": "https://g1.proy-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36"
+          }
+        },
+        {
+          "url": "http://45.238.54.67:8000/play/a03g/index.m3u8",
+          "headers": {
+            "User-Agent": "Mozilla/5.0"
+          }
+        },
+        {
+          "url": "https://g5.vxral-slo.transport.edge-access.net/a12/ngrp:a24-100056_all/playlist.m3u8?sense=true",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36"
+          }
+        }
+      ]
     },
     {
       "nombre": "Canal E / Perfil TV (prueba)",
