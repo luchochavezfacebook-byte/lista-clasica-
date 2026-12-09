@@ -11,20 +11,10 @@ import json
 import time
 from pathlib import Path
 from verificar_canales import check
+from catalogos_clasica import cargar_canales
 
 ROOT=Path(__file__).resolve().parents[1]
-CATALOGS=[
-    'fuentes.json',
-    'fuentes_mundotv.json',
-    'fuentes_populares_2026.json',
-    'fuentes_noviembre_2026.json',
-    'fuentes_netvideo_2026.json',
-    'fuentes_tvplay_es_2026.json',
-    'fuentes_regionales_20261123.json',
-    'fuentes_fast_playtv_20261123.json',
-    'fuentes_deportes_prueba_20261123.json',
-    'fuentes_usuario_argentina_20261123.json',
-]
+
 GOOD={'segmento_accesible'}
 def tag(src, kind='principal'):
     return {'canal':src['nombre'],'id':src.get('tvg_id',''),
@@ -45,15 +35,9 @@ def batch(source_list, phase, workers=18):
             results[key(src)]={**tag(src,phase),'estado':r['estado'],'detalle':r.get('detalle','')}
     return results
 def main():
-    all_channels=[]
-    for filename in CATALOGS:
-        p=ROOT / filename
-        if not p.exists(): continue
-        rows=json.loads(p.read_text(encoding='utf-8'))['canales']
-        for ch in rows:
-            ch=dict(ch,archivo=filename)
-            all_channels.append(ch)
-        print('CATALOGO',filename,len(rows),flush=True)
+    all_channels=cargar_canales()
+    for nombre,total in collections.Counter(c['archivo'] for c in all_channels).items():
+        print('CATALOGO',nombre,total,flush=True)
     seen=set()
     channels=[]
     for src in all_channels:

@@ -1,79 +1,38 @@
 #!/usr/bin/env python3
 """Validación offline; no comprueba reproducción ni descarga video."""
 import json
-import ipaddress
 import re
 from pathlib import Path
-from urllib.parse import urlsplit, parse_qsl
+from urllib.parse import urlsplit
 
-from generar_lista import CATEGORIES, thematic_category
+from catalogos_clasica import cargar_canales, leer, url_hls_valida
+from generar_lista import CATEGORIES, build
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 def main():
-    hls = json.loads((ROOT / 'fuentes.json').read_text(encoding='utf-8'))['canales']
-    mundo = json.loads((ROOT / 'fuentes_mundotv.json').read_text(encoding='utf-8'))['canales']
-    popular = json.loads((ROOT / 'fuentes_populares_2026.json').read_text(encoding='utf-8'))['canales']
-    noviembre = json.loads((ROOT / 'fuentes_noviembre_2026.json').read_text(encoding='utf-8'))['canales']
-    netvideo_path = ROOT / 'fuentes_netvideo_2026.json'
-    netvideo = json.loads(netvideo_path.read_text(encoding='utf-8'))['canales'] if netvideo_path.exists() else []
-    tvplay_es_path = ROOT / 'fuentes_tvplay_es_2026.json'
-    tvplay_es = json.loads(tvplay_es_path.read_text(encoding='utf-8'))['canales'] if tvplay_es_path.exists() else []
-    regional_path = ROOT / 'fuentes_regionales_20261123.json'
-    regional = json.loads(regional_path.read_text(encoding='utf-8'))['canales'] if regional_path.exists() else []
-    fast_path = ROOT / 'fuentes_fast_playtv_20261123.json'
-    fast = json.loads(fast_path.read_text(encoding='utf-8'))['canales'] if fast_path.exists() else []
-    sports_path = ROOT / 'fuentes_deportes_prueba_20261123.json'
-    sports = json.loads(sports_path.read_text(encoding='utf-8'))['canales'] if sports_path.exists() else []
-    manual_path = ROOT / 'fuentes_usuario_argentina_20261123.json'
-    manual = json.loads(manual_path.read_text(encoding='utf-8'))['canales'] if manual_path.exists() else []
-    all_hls = hls + mundo + popular + noviembre + netvideo + tvplay_es + regional + fast + sports + manual
-    youtube = json.loads((ROOT / 'youtube_en_vivo.json').read_text(encoding='utf-8'))['canales']
-    assert hls and mundo and popular and noviembre and youtube, 'Catálogos vacíos'
+    all_hls = cargar_canales()
+    manual = leer('fuentes_usuario_argentina_20261123.json')['canales']
+    youtube = leer('youtube_en_vivo.json')['canales']
+    assert all_hls and youtube, 'Catálogos vacíos'
     assert len({c['tvg_id'] for c in all_hls}) == len(all_hls), 'IDs HLS duplicados'
     assert len({c['tvg_id'] for c in youtube}) == len(youtube), 'Canales YouTube duplicados'
 
     for channel in all_hls:
         assert channel.get('pais') and channel.get('categoria') == channel['pais'] + ' TV', 'País/categoría inválido: ' + channel['nombre']
         url = channel['url'].strip()
-        parts = urlsplit(url)
-        proveedor_http = (parts.scheme == 'http' and parts.hostname == '200.80.230.125' and parts.port == 5056
-                          and re.fullmatch(r'/Live/[0-9a-f]{32}/[A-Za-z0-9_-]+\.playlist\.m3u8', parts.path, re.I))
-        proveedor_usuario_http = False
-        if parts.scheme == 'http' and channel.get('origen') == 'catalogo_usuario_20261123' and parts.hostname and not parts.query and not parts.username and not parts.password:
-            try:
-                proveedor_usuario_http = ipaddress.ip_address(parts.hostname).is_global
-            except ValueError:
-                proveedor_usuario_http = False
-        assert (parts.scheme == 'https' or proveedor_http or proveedor_usuario_http) and parts.hostname, 'URL inválida: ' + channel['nombre']
-        assert parts.path.lower().endswith('.m3u8'), 'Señal no HLS: ' + channel['nombre']
-        assert parts.hostname != 'manifest.googlevideo.com', 'Manifiesto temporal'
-        assert not parts.username and not parts.password, 'Credenciales en URL'
-        params = {name.lower() for name, _ in parse_qsl(parts.query, keep_blank_values=True)}
-        assert not params.intersection({'access_token', 'token', 'sig', 'signature', 'expire', 'sid', 'uid'}), 'Parámetros temporales'
-        assert not re.search(r'[\r\n]', url), 'Salto de línea en URL'
+        assert url_hls_valida(url, channel), 'Señal HLS no válida: ' + channel['nombre']
         for field in ('user_agent', 'referrer'):
             val = channel.get(field, '')
             assert isinstance(val, str) and len(val) <= 240 and not re.search(r'[\r\n]', val), 'Encabezado inválido'
         backups = channel.get('backups', [])
-        max_backups = 64 if channel.get('origen') == 'catalogo_usuario_20261123' else 2
+        max_backups = 64 if (channel.get('origen') == 'catalogo_usuario_20261123' or channel.get('_ediciones_publicadas') or channel.get('_flow')) else 2
         assert isinstance(backups, list) and len(backups) <= max_backups, 'Demasiados respaldos'
         for backup in backups:
             assert isinstance(backup, dict), 'Respaldo no válido'
             backup_url = backup.get('url', '')
-            parts = urlsplit(backup_url)
-            respaldo_usuario_http = False
-            if channel.get('origen') == 'catalogo_usuario_20261123' and parts.scheme == 'http' and parts.hostname and not parts.query and not parts.username and not parts.password:
-                try:
-                    respaldo_usuario_http = ipaddress.ip_address(parts.hostname).is_global
-                except ValueError:
-                    respaldo_usuario_http = False
-            assert (parts.scheme == 'https' or respaldo_usuario_http) and parts.hostname and not parts.username and not parts.password, 'Respaldo URL inválida'
-            assert parts.path.lower().endswith('.m3u8') and parts.hostname != 'manifest.googlevideo.com', 'Respaldo no HLS o firmado'
-            backup_params = {name.lower() for name, _ in parse_qsl(parts.query, keep_blank_values=True)}
-            assert not backup_params.intersection({'access_token', 'token', 'sig', 'signature', 'expire', 'sid', 'uid'}), 'Respaldo con token'
-            assert not re.search(r'[\r\n]', backup_url), 'Salto de línea en respaldo'
+            assert url_hls_valida(backup_url, channel, respaldo=True), 'Respaldo no válido: ' + channel['nombre']
             headers = backup.get('headers', {})
             assert isinstance(headers, dict), 'Encabezados de respaldo inválidos'
             assert all(isinstance(k, str) and isinstance(v, str)
@@ -119,8 +78,13 @@ def main():
         expected = len({c['url'] for c in all_hls}) if filename == 'lista_clasica.m3u' else len(youtube_listos)
         assert content.count('#EXTINF:') == expected, 'Cantidad incorrecta de canales'
         if filename == 'lista_clasica.m3u':
-            groups = re.findall(r'group-title="([^"]+)"', content)
-            assert len(groups) == expected and set(groups) <= set(CATEGORIES), 'Categoría temática inválida'
+            assert content == build({'canales': all_hls}), 'La lista publicada difiere de sus fuentes'
+            anexo = {c['extinf'] for c in all_hls if 'extinf' in c}
+            etiquetas = [line for line in content.splitlines() if line.startswith('#EXTINF:')]
+            assert all(etiquetas.count(line) == 1 for line in anexo), 'Se perdió una entrada manual'
+            ordenadas = [line for line in etiquetas if line not in anexo]
+            groups = [re.search(r'group-title="([^"]+)"', line)[1] for line in ordenadas]
+            assert set(groups) <= set(CATEGORIES), 'Categoría temática inválida'
             assert [CATEGORIES.index(x) for x in groups] == sorted(CATEGORIES.index(x) for x in groups), 'Orden temático inválido'
             assert 'group-title="Argentina YT"' not in content, 'Fuentes YouTube dentro del reproductor HLS'
             assert 'youtube.com/' not in content and 'youtu.be/' not in content, 'Enlace YouTube no reproducible en V62'
@@ -142,7 +106,7 @@ def main():
             assert content.count('tvfull-player="youtube"') == len(youtube_listos), 'Falta marca de reproductor YouTube'
             assert '.m3u8' not in content, 'La Lista Clásica YT no debe contener HLS'
 
-    print(f'OK: {len(hls)} HLS originales + {len(mundo)} Mundo TV + {len(popular)} populares anteriores + {len(noviembre)} de noviembre 2026 + {len(netvideo)} Netvideo + {len(tvplay_es)} TVPlay ES + {len(regional)} regionales + {len(fast)} FAST PlayTV + {len(sports)} deportes prueba + {len(manual)} fuentes usuario Argentina; {len({c["url"] for c in all_hls})} URL HLS únicas, {len(youtube_listos)} YouTube publicadas ({len(youtube) - len(youtube_listos)} pendientes).')
+    print(f'OK: {len({c["url"] for c in all_hls})} canales en Lista Clásica y {len(youtube_listos)} en YouTube.')
     print('Advertencia: pruebas estructurales, no certificación de disponibilidad.')
 
 

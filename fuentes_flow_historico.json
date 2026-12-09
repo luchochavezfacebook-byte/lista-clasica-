@@ -1,0 +1,721 @@
+{
+  "nombre": "Flow · fuentes recuperadas",
+  "fecha_catalogo": "2026-08-10",
+  "fecha_incorporacion": "2026-12-09",
+  "canales": [
+    {
+      "tvg_id": "FlowHistorico.canal-11-chaco",
+      "nombre": "Canal 11 Chaco",
+      "pais": "Argentina",
+      "categoria": "Argentina TV",
+      "tematica": "Televisión Nacional",
+      "url": "https://srv2.zcast.com.br/machagay/machagay/playlist.m3u8",
+      "logo": "https://app.femon.net/tv/banners/6978f9133f27a7.18397801.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.canal-2-san-luis",
+      "nombre": "Canal 2 San Luis",
+      "pais": "Argentina",
+      "categoria": "Argentina TV",
+      "tematica": "Televisión Nacional",
+      "url": "https://stream.arcast.net:4443/sanluisctv/sanluisctv/playlist.m3u8",
+      "logo": "https://app.femon.net/tv/banners/6978f5e5bc4765.31748366.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.canal-7-mendoza",
+      "nombre": "Canal 7 Mendoza",
+      "pais": "Argentina",
+      "categoria": "Argentina TV",
+      "tematica": "Televisión Nacional",
+      "url": "https://g3.vxral-slo.transport.edge-access.net/a01/ngrp:canal7mendoza-100056_all/canal7mendoza-100056_720p.m3u8",
+      "logo": "https://app.femon.net/tv/banners/69a1ca857c9827.27086056.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.canal-8-la-rioja",
+      "nombre": "Canal 8 La Rioja",
+      "pais": "Argentina",
+      "categoria": "Argentina TV",
+      "tematica": "Televisión Nacional",
+      "url": "https://srvchp.witel.ar:1936/live/teveocho/playlist.m3u8",
+      "logo": "https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/8-la-rioja-a0b709.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.canal-8-mendoza",
+      "nombre": "Canal 8 Mendoza",
+      "pais": "Argentina",
+      "categoria": "Argentina TV",
+      "tematica": "Televisión Nacional",
+      "url": "https://videostream.shockmedia.com.ar:19360/canal8/canal8.m3u8",
+      "logo": "https://app.femon.net/tv/banners/69ce0862d9cbe2.86377922.jpg",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.canal-9-santa-cruz",
+      "nombre": "Canal 9 Santa Cruz",
+      "pais": "Argentina",
+      "categoria": "Argentina TV",
+      "tematica": "Televisión Nacional",
+      "url": "https://5f700d5b2c46f.streamlock.net/canal9santacruz/canal9santacruz/playlist.m3u8",
+      "logo": "https://app.femon.net/tv/banners/69e2327ec8a109.23009918.jpg",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.san-luis",
+      "nombre": "San Luis+",
+      "pais": "Argentina",
+      "categoria": "Argentina TV",
+      "tematica": "Televisión Nacional",
+      "url": "https://stream.radiosmundiales.com:19360/sanluismas/sanluismas.m3u8",
+      "logo": "https://app.femon.net/tv/banners/6978f3c45bd293.03075745.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.lpf-play-1",
+      "nombre": "LPF Play 1",
+      "pais": "Argentina",
+      "categoria": "Argentina TV",
+      "tematica": "Deportes",
+      "url": "https://emitiendoenvivo.com:443/lpf/1.m3u8",
+      "logo": "https://lpf.vod.immergo.tv/lpf-immergo/uploaded/9ac81436-28e2-4e50-9775-e69dc8192797.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.lpf-play-2",
+      "nombre": "LPF Play 2",
+      "pais": "Argentina",
+      "categoria": "Argentina TV",
+      "tematica": "Deportes",
+      "url": "https://emitiendoenvivo.com:443/lpf/3.m3u8",
+      "logo": "https://lpf.vod.immergo.tv/lpf-immergo/uploaded/9ac81436-28e2-4e50-9775-e69dc8192797.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.lpf-play-3",
+      "nombre": "LPF Play 3",
+      "pais": "Argentina",
+      "categoria": "Argentina TV",
+      "tematica": "Deportes",
+      "url": "https://emitiendoenvivo.com:443/lpf/5.m3u8",
+      "logo": "https://lpf.vod.immergo.tv/lpf-immergo/uploaded/9ac81436-28e2-4e50-9775-e69dc8192797.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.lpf-play-4",
+      "nombre": "LPF Play 4",
+      "pais": "Argentina",
+      "categoria": "Argentina TV",
+      "tematica": "Deportes",
+      "url": "https://emitiendoenvivo.com:443/lpf/7.m3u8",
+      "logo": "https://lpf.vod.immergo.tv/lpf-immergo/uploaded/9ac81436-28e2-4e50-9775-e69dc8192797.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.lpf-play-5",
+      "nombre": "LPF Play 5",
+      "pais": "Argentina",
+      "categoria": "Argentina TV",
+      "tematica": "Deportes",
+      "url": "https://emitiendoenvivo.com:443/lpf/9.m3u8",
+      "logo": "https://lpf.vod.immergo.tv/lpf-immergo/uploaded/9ac81436-28e2-4e50-9775-e69dc8192797.png",
+      "origen": "flow_historico",
+      "backups": [
+        {
+          "url": "https://emitiendoenvivo.com:443/lpf/10.m3u8",
+          "headers": {}
+        }
+      ]
+    },
+    {
+      "tvg_id": "FlowHistorico.lpf-play-6",
+      "nombre": "LPF Play 6",
+      "pais": "Argentina",
+      "categoria": "Argentina TV",
+      "tematica": "Deportes",
+      "url": "https://emitiendoenvivo.com:443/lpf/11.m3u8",
+      "logo": "https://lpf.vod.immergo.tv/lpf-immergo/uploaded/9ac81436-28e2-4e50-9775-e69dc8192797.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.barca-tv",
+      "nombre": "Barça TV",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Deportes Internacionales",
+      "url": "https://amg17560-fcb-amg17560c1-rakuten-uk-4891.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaenglish-rakutenuk/playlist.m3u8",
+      "logo": "https://app.femon.net/tv/banners/697928e248d135.77252478.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.dazn-ringside",
+      "nombre": "DAZN Ringside",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Deportes Internacionales",
+      "url": "https://aegis-cloudfront-1.tubi.video/bfad29e2-5bee-44f3-8256-127324e8b106/playlist.m3u8",
+      "logo": "https://app.femon.net/tv/banners/697927c00c8d58.09125879.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.fox-tubi",
+      "nombre": "Fox Tubi",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Deportes Internacionales",
+      "url": "https://live-manifest.production-public.tubi.io/live/35557bb9-7c94-40ea-85f7-c94d852f8374/playlist.m3u8",
+      "logo": "https://app.femon.net/tv/banners/69790078e92ce2.82202045.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.inter-24-7",
+      "nombre": "Inter 24/7",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Deportes Internacionales",
+      "url": "https://amg27604-amg27604c1-amgplt0165.playout.now3.amagi.tv/playlist/amg27604-amg27604c1-amgplt0165/playlist.m3u8",
+      "logo": "https://images-1.rakuten.tv/storage/global-live-channel/translation/artwork/3519342e-d891-46ef-923e-27b698550a13.jpeg",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.red-bull-tv-rakuten-espana",
+      "nombre": "Red Bull TV (Rakuten España)",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Deportes Internacionales",
+      "url": "https://73554b8d.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX1JlZEJ1bGxUVl9ITFM/playlist.m3u8",
+      "logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/cf356519-2a5a-4d5e-9737-e133f5c5a5c8.jpeg",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.top-barca",
+      "nombre": "Top Barça",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Deportes Internacionales",
+      "url": "https://amg17560-fcb-amg17560c2-rakuten-es-4889.playouts.now.amagi.tv/playlist/amg17560-fcbarcelona-topbarcaspanish-rakutenes/playlist.m3u8",
+      "logo": "https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/ff403089-1c81-41d3-bb18-b817b1f01721.jpeg",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.tudn",
+      "nombre": "TUDN",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Deportes Internacionales",
+      "url": "http://38.68.134.207/live/ry6utrh/s.m3u8",
+      "logo": "https://app.femon.net/tv/banners/69c88318a51a63.57640053.webp",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.grjngo",
+      "nombre": "Grjngo",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Películas y Series",
+      "url": "https://amogonetworx-grjngo-2-eu.plex.wurl.tv/playlist.m3u8",
+      "logo": "https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/grjngo-b40225.webp",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.az-clic",
+      "nombre": "AZ Clic",
+      "pais": "México",
+      "categoria": "México TV",
+      "tematica": "Entretenimiento",
+      "url": "https://azt-cl.otteravision.com/azt/cl/cl.m3u8",
+      "logo": "https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/az-clic-c5d4e8.webp",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.az-corazon",
+      "nombre": "AZ Corazón",
+      "pais": "México",
+      "categoria": "México TV",
+      "tematica": "Películas y Series",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6604",
+      "logo": "https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/az-corazon-1df91a.webp",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.canela-tv",
+      "nombre": "Canela TV",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Películas y Series",
+      "url": "https://amg00658-amg00658c108-canelatv-international-7664.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00658-canelamediafast-canelatvlatamapp-canelatvinternational/playlist.m3u8",
+      "logo": "https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/canela-530615.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.jta-tv",
+      "nombre": "JTA TV",
+      "pais": "Argentina",
+      "categoria": "Argentina TV",
+      "tematica": "Religión",
+      "url": "https://streaming.jtamendoza.com/hls/test.m3u8",
+      "logo": "https://pbs.twimg.com/profile_images/1318990468290646016/D65h3HYF_400x400.jpg",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.radio-con-vos",
+      "nombre": "Radio Con Vos",
+      "pais": "Argentina",
+      "categoria": "Argentina TV",
+      "tematica": "Música y Radio",
+      "url": "https://server1.stweb.tv/rcvos/live/playlist.m3u8",
+      "logo": "https://app.femon.net/tv/banners/697904adbbcf98.82251040.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.good-101-1-fm",
+      "nombre": "Good 101.1 FM",
+      "pais": "Argentina",
+      "categoria": "Argentina TV",
+      "tematica": "Música y Radio",
+      "url": "https://streamyes.alsolnet.com/goodradio/live/playlist.m3u8",
+      "logo": "https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/good-101-1-fm-7595de.jpg",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.radio-mitre-jujuy",
+      "nombre": "Radio Mitre Jujuy",
+      "pais": "Argentina",
+      "categoria": "Argentina TV",
+      "tematica": "Música y Radio",
+      "url": "https://5cd577a3dd8ec.streamlock.net/radiomitre/live_2/playlist.m3u8",
+      "logo": "https://static-c4-1.s3.amazonaws.com/assets/img/logos/radiomitre-logo-500x353.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.pop-radio-101-5",
+      "nombre": "Pop Radio 101.5",
+      "pais": "Argentina",
+      "categoria": "Argentina TV",
+      "tematica": "Música y Radio",
+      "url": "https://popradio.stweb.tv/popradio/live/playlist.m3u8",
+      "logo": "https://app.femon.net/tv/banners/6979065d5c3583.06718740.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.radio-10",
+      "nombre": "Radio 10",
+      "pais": "Argentina",
+      "categoria": "Argentina TV",
+      "tematica": "Música y Radio",
+      "url": "https://radio10.stweb.tv/radio10/live/playlist.m3u8",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Logo-radio10.svg/120px-Logo-radio10.svg.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.vale-97-5",
+      "nombre": "Vale 97.5",
+      "pais": "Argentina",
+      "categoria": "Argentina TV",
+      "tematica": "Música y Radio",
+      "url": "https://vale.stweb.tv/vale/live/playlist.m3u8",
+      "logo": "https://app.femon.net/tv/banners/697906a2a53c79.66589799.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.tv-globo",
+      "nombre": "TV Globo",
+      "pais": "Brasil",
+      "categoria": "Brasil TV",
+      "tematica": "Televisión Internacional",
+      "url": "https://live.mediapro.com.br/hls/bh-globo/index.m3u8",
+      "logo": "https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/tv-globo-ea84bb.webp",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.el-pais",
+      "nombre": "El País",
+      "pais": "España",
+      "categoria": "España TV",
+      "tematica": "Noticias Internacionales",
+      "url": "https://d2epgk1fomaa1g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9n8y4tw0bk3an/live/fast-channel-el-pais/fast-channel-el-pais.m3u8",
+      "logo": "https://i.ytimg.com/vi/4MrSOuQGmeU/hqdefault.jpg",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.newsmax-2",
+      "nombre": "Newsmax 2",
+      "pais": "Estados Unidos",
+      "categoria": "Estados Unidos TV",
+      "tematica": "Noticias Internacionales",
+      "url": "https://amg00217-newsmax-amg00217c4-plex-us-9039.playouts.now.amagi.tv/index.m3u8",
+      "logo": "https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/newsmax-2-aafd1d.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.telemundo-2",
+      "nombre": "Telemundo 2",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Televisión Internacional",
+      "url": "https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/32d83610-b3ed-4e0c-bc1a-9cf4055cc405/3.m3u8",
+      "logo": "https://i.postimg.cc/yx613kKm/TELEMUNDOMX.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.tennis-channel",
+      "nombre": "Tennis Channel",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Deportes Internacionales",
+      "url": "https://amg01444-tennischannelth-tennischde-samsungat-p3jwq.amagi.tv/playlist/amg01444-tennischannelth-tennischde-samsungat/playlist.m3u8",
+      "logo": "https://app.femon.net/tv/banners/6979009e864eb6.34730223.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.world-billiards-tv",
+      "nombre": "World Billiards TV",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Deportes Internacionales",
+      "url": "https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8",
+      "logo": "https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/80af06f2-a12e-4406-bd13-b932fd69fffe.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.dazn-f1",
+      "nombre": "DAZN F1",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Deportes Internacionales",
+      "url": "https://tvorb.net/ZTV/6918-live.m3u8",
+      "logo": "https://i.ibb.co/m5XrNyjB/image-7.jpg",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.mi-coche-clasico",
+      "nombre": "Mi Coche Clásico",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Deportes Internacionales",
+      "url": "https://jmp2.uk/plu-656e2536fbc15b00084ae29d.m3u8",
+      "logo": "https://i.ibb.co/S42qWG8Z/Clasi.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.motor-sur",
+      "nombre": "Motor Sur",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Deportes Internacionales",
+      "url": "https://edge.enhdtv.com/8116/index.m3u8",
+      "logo": "https://i.ibb.co/RpRsNLpc/Picsart-26-04-15-00-41-24-258.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.nascar",
+      "nombre": "NASCAR",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Deportes Internacionales",
+      "url": "https://amg00115-amg00115c1-nascar-northamerica-6927.playouts.now.amagi.tv/playlist.m3u8",
+      "logo": "https://i.ibb.co/wZt2vYbY/Picsart-26-04-15-11-25-23-215.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.rally-tv",
+      "nombre": "Rally TV",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Deportes Internacionales",
+      "url": "https://dv1e2nq0r4g7p.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n8rallqdrsy49/playlist.m3u8",
+      "logo": "https://i.ibb.co/9mSsCnv2/Picsart-26-04-15-13-24-42-448.png",
+      "origen": "flow_historico",
+      "backups": [
+        {
+          "url": "https://dms.redbull.tv/v5/destination/rallytv/07f960dc-fd36-466c-971f-64a597518b83/personal_computer/http/us/es_US/playlist.m3u8",
+          "headers": {}
+        }
+      ]
+    },
+    {
+      "tvg_id": "FlowHistorico.speed-sport",
+      "nombre": "Speed Sport",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Deportes Internacionales",
+      "url": "https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8",
+      "logo": "https://i.ibb.co/YF3VxdxN/Picsart-26-04-15-13-37-11-905.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.fuel-tv",
+      "nombre": "Fuel TV",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Deportes Internacionales",
+      "url": "https://amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv/hls/amagi_hls_data_rakutenAA-fueltvemeaen/CDN/master.m3u8",
+      "logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/d7755b9a-5d95-4d1c-8615-d061c709ea2d.jpeg",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.racer-international",
+      "nombre": "Racer International",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Deportes Internacionales",
+      "url": "https://amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv/playlist/amg00378-mavtvfast-motorsportsnetwork-rakutenus/playlist.m3u8",
+      "logo": "https://images-2.rakuten.tv/storage/global-live-channel/translation/artwork/e99fd425-48f6-4ced-b550-a9faca315a4d.jpeg",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.hard-knocks",
+      "nombre": "Hard Knocks",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Deportes Internacionales",
+      "url": "https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Hard-Knocks-DistroTV/109.m3u8",
+      "logo": "https://i.ibb.co/MGq0gyX/hard-knocks.webp",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.ufc",
+      "nombre": "UFC",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Deportes Internacionales",
+      "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99951134/hls/playlist.m3u8?ads.xumo_channelId=99951134",
+      "logo": "https://i.ibb.co/67T1kgch/uffc.png",
+      "origen": "flow_historico"
+    },
+    {
+      "tvg_id": "FlowHistorico.p-f-l-mma",
+      "nombre": "P.F.L. MMA",
+      "pais": "Internacional",
+      "categoria": "Internacional TV",
+      "tematica": "Deportes Internacionales",
+      "url": "https://a883593c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X1BGTE1NQV9ITFM/playlist.m3u8",
+      "logo": "https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/f4058a54-67b9-432c-b80e-3bfcf8d2d6d1.jpeg",
+      "origen": "flow_historico"
+    }
+  ],
+  "respaldos_por_id": {
+    "NetvideoTVPlay.MediosProvincia": [
+      {
+        "url": "http://arcast.net:1935/mp/mp/playlist.m3u8",
+        "headers": {}
+      }
+    ],
+    "1057": [
+      {
+        "url": "https://iptv.ixfo.com.ar:30443/c21tv/hd/c21tv/playlist.m3u8",
+        "headers": {}
+      }
+    ],
+    "MundoTV.0009": [
+      {
+        "url": "https://stream.arcast.net:4443/c3lapampa/ngrp:c3lapampa_all/playlist.m3u8",
+        "headers": {}
+      }
+    ],
+    "1346": [
+      {
+        "url": "http://streamyes.alsolnet.com/canal34hd/live/playlist.m3u8",
+        "headers": {}
+      }
+    ],
+    "MundoTV.0010": [
+      {
+        "url": "https://5cd577a3dd8ec.streamlock.net/CAMARAS/live3/playlist.m3u8",
+        "headers": {}
+      }
+    ],
+    "260": [
+      {
+        "url": "http://streamlov.alsolnet.com/canal4sanjuan/live/playlist.m3u8",
+        "headers": {}
+      }
+    ],
+    "5tv.ar": [
+      {
+        "url": "http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8",
+        "headers": {}
+      }
+    ],
+    "NetvideoTVPlay.telesolsanjuan": [
+      {
+        "url": "https://cnnsanjuan.com:9999/live/telesol/playlist.m3u8",
+        "headers": {}
+      }
+    ],
+    "NGFederal.ar": [
+      {
+        "url": "http://www.coninfo.net:1935/tvlink/live/playlist.m3u8",
+        "headers": {}
+      }
+    ],
+    "264": [
+      {
+        "url": "https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8",
+        "headers": {}
+      }
+    ],
+    "Canal7Salta.ar": [
+      {
+        "url": "https://vivo.solumedia.com:19360/cooperativa/cooperativa.m3u8",
+        "headers": {}
+      }
+    ],
+    "NetvideoTVPlay.canal9televida": [
+      {
+        "url": "https://unlimited1-saopaulo.dps.live/televidaar/televidaar.smil/playlist.m3u8",
+        "headers": {}
+      }
+    ],
+    "Usuario20261123.0264": [
+      {
+        "url": "http://67.220.85.16/live/xkwgbq/s.m3u8",
+        "headers": {}
+      }
+    ],
+    "MundoTV.0237": [
+      {
+        "url": "https://rmtv.akamaized.net/hls/live/2043156/rmtv-en-mob/bitrate_3.m3u8",
+        "headers": {}
+      }
+    ],
+    "Usuario20261123.0224": [
+      {
+        "url": "https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8",
+        "headers": {}
+      }
+    ],
+    "Usuario20261123.0297": [
+      {
+        "url": "https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8",
+        "headers": {}
+      }
+    ],
+    "NetvideoTVPlay.RedAvenir": [
+      {
+        "url": "https://streamer1.streamhost.org/salive/GMIredadvenirh/chunks.m3u8",
+        "headers": {}
+      }
+    ],
+    "Cadena103TV.ar": [
+      {
+        "url": "http://arcast.net:1935/cadena103/cadena103/playlist.m3u8",
+        "headers": {}
+      }
+    ],
+    "MundoTV.0101": [
+      {
+        "url": "https://copacogen.desdeparaguay.net/venusmedia/venusmedia/index.m3u8",
+        "headers": {}
+      }
+    ],
+    "TvPlayES.fifa-es": [
+      {
+        "url": "https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8",
+        "headers": {}
+      }
+    ],
+    "Usuario20261123.0427": [
+      {
+        "url": "http://138.121.12.126:9000/play/a02a/index.m3u8",
+        "headers": {}
+      }
+    ]
+  },
+  "pendientes_de_manifiesto": [
+    {
+      "nombre": "EVENTOS",
+      "url": "http://45.170.130.224:8000/play/a04k"
+    },
+    {
+      "nombre": "AM 910",
+      "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/LA_RED_AM910"
+    },
+    {
+      "nombre": "Blue FM 100.7",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/BLUE_FM_100_7AAC.aac"
+    },
+    {
+      "nombre": "Cadena Alegria",
+      "url": "https://srv10.streamingradio.ar:8014/stream?type=http&nocache=22"
+    },
+    {
+      "nombre": "Cadena Tres",
+      "url": "https://liveradio.mediainbox.net/radio3.mp3"
+    },
+    {
+      "nombre": "Del Sur",
+      "url": "https://cdn1.tvlin.net/icecast/radiodelsuraudio/icecast.audio"
+    },
+    {
+      "nombre": "Del Valle 99.1",
+      "url": "https://streaming.radiosenlinea.com.ar/8552/stream/1/"
+    },
+    {
+      "nombre": "Disney",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/DISNEY_ARG_BA_ADP.aac"
+    },
+    {
+      "nombre": "DSports Radio",
+      "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/DSPORTSRADIO"
+    },
+    {
+      "nombre": "El Destape",
+      "url": "https://ipanel.instream.audio/8004/stream"
+    },
+    {
+      "nombre": "Estacion 21",
+      "url": "https://server.laradio.online/proxy/jorge_benitez?mp=/stream"
+    },
+    {
+      "nombre": "FM Cordoba",
+      "url": "https://liveradio.mediainbox.net/fmcordoba.mp3"
+    },
+    {
+      "nombre": "La 100",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/FM999_56.mp3"
+    },
+    {
+      "nombre": "La Elegida",
+      "url": "https://stm.gmpro.top:7036/stream"
+    },
+    {
+      "nombre": "La Red",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LA_RED_AM910AAC.aac"
+    },
+    {
+      "nombre": "LU5 de Neuquén",
+      "url": "https://live.lu5am.com:8443/LU5?type=.mp3&_=1"
+    },
+    {
+      "nombre": "Mas Tropical",
+      "url": "https://streaming2.mundoradio.com.ar/8512/stream"
+    },
+    {
+      "nombre": "Mia",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/FM1041_56AAC.aac"
+    },
+    {
+      "nombre": "Nacional",
+      "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad1"
+    },
+    {
+      "nombre": "Popular",
+      "url": "https://liveradio.mediainbox.net/popular.mp3"
+    },
+    {
+      "nombre": "Punto de Encuentro",
+      "url": "https://radio16.servidorderadio.net:8662/stream"
+    },
+    {
+      "nombre": "Rivadavia",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RIVADAVIAAAC.aac"
+    },
+    {
+      "nombre": "Rock & Pop",
+      "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ROCKANDPOPAAC.aac"
+    }
+  ]
+}
