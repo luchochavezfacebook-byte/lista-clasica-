@@ -43,6 +43,8 @@ def cargar_canales():
                 canal['_sin_extension'] = anteriores_sin_extension.intersection(urls_de(canal))
             canales.append(dict(canal, archivo=archivo))
     for canal in ediciones['anexo']:
+        if canal['tvg_id'] in omitidos:
+            continue
         # Este anexo ya se publicaba con etiquetas de guía propias y en este orden.
         etiqueta = canal['extinf']
         if not etiqueta.startswith('#EXTINF:-1 ') or any(c in etiqueta for c in '\r\n'):
@@ -52,10 +54,14 @@ def cargar_canales():
         canales.append(dict(canal, pais=pais, categoria=pais+' TV', logo=logo[1] if logo else '',
                             archivo='ediciones_lista_clasica.json', _ediciones_publicadas={canal['url']}))
     for canal in flow['canales']:
+        if canal['tvg_id'] in omitidos:
+            continue
         canales.append(dict(canal, archivo='fuentes_flow_historico.json', _flow=set(urls_de(canal))))
     por_id = {c['tvg_id']: c for c in canales}
     ocupadas = {u for c in canales for u in urls_de(c)}
     for identificador, respaldos in flow['respaldos_por_id'].items():
+        if identificador not in por_id:
+            continue  # Canal omitido: sus respaldos tampoco se publican.
         canal = por_id[identificador]
         for respaldo in respaldos:
             url = respaldo['url']

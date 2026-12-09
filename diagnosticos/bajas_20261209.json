@@ -1,0 +1,327 @@
+{
+  "fecha_utc": "2026-12-09",
+  "razon": "Retiradas a pedido del usuario: la URL principal falló en dos intentos (lista, variante y primer segmento HLS) y no tenían respaldo funcional. Pruebas hechas fuera de Argentina; los 403 pueden ser geobloqueo. Para restaurar un canal, quitar su tvg_id de \"omitidos\" en ediciones_lista_clasica.json y regenerar.",
+  "n": 40,
+  "canales": [
+    {
+      "nombre": "Canal 2 NexTV Rafaela",
+      "tvg_id": "Canal2NexTVRafaela.ar",
+      "archivo": "fuentes_noviembre_2026.json",
+      "tematica": "Televisión Nacional",
+      "url": "https://edge.enhdtv.com/nexthd/index.m3u8",
+      "motivo": "HTTP 404"
+    },
+    {
+      "nombre": "Canal 5 Santa Fe",
+      "tvg_id": "MundoTV.0014",
+      "archivo": "fuentes_mundotv.json",
+      "tematica": "Televisión Nacional",
+      "url": "https://stream.arcast.com.ar/c5sf/c5sf/playlist.m3u8",
+      "motivo": "HTTP 404"
+    },
+    {
+      "nombre": "Canal 9 Santa Cruz",
+      "tvg_id": "FlowHistorico.canal-9-santa-cruz",
+      "archivo": "fuentes_flow_historico.json",
+      "tematica": "Televisión Nacional",
+      "url": "https://5f700d5b2c46f.streamlock.net/canal9santacruz/canal9santacruz/playlist.m3u8",
+      "motivo": "sin conexión/servidor caído"
+    },
+    {
+      "nombre": "Mas Norte TV",
+      "tvg_id": "MundoTV.0035",
+      "archivo": "fuentes_mundotv.json",
+      "tematica": "Televisión Nacional",
+      "url": "https://live.arnoproducciones.com/hls/norte.m3u8",
+      "motivo": "HTTP 404"
+    },
+    {
+      "nombre": "LPF Play 1",
+      "tvg_id": "FlowHistorico.lpf-play-1",
+      "archivo": "fuentes_flow_historico.json",
+      "tematica": "Deportes",
+      "url": "https://emitiendoenvivo.com:443/lpf/1.m3u8",
+      "motivo": "HTTP 404"
+    },
+    {
+      "nombre": "LPF Play 2",
+      "tvg_id": "FlowHistorico.lpf-play-2",
+      "archivo": "fuentes_flow_historico.json",
+      "tematica": "Deportes",
+      "url": "https://emitiendoenvivo.com:443/lpf/3.m3u8",
+      "motivo": "HTTP 404"
+    },
+    {
+      "nombre": "LPF Play 3",
+      "tvg_id": "FlowHistorico.lpf-play-3",
+      "archivo": "fuentes_flow_historico.json",
+      "tematica": "Deportes",
+      "url": "https://emitiendoenvivo.com:443/lpf/5.m3u8",
+      "motivo": "HTTP 404"
+    },
+    {
+      "nombre": "LPF Play 4",
+      "tvg_id": "FlowHistorico.lpf-play-4",
+      "archivo": "fuentes_flow_historico.json",
+      "tematica": "Deportes",
+      "url": "https://emitiendoenvivo.com:443/lpf/7.m3u8",
+      "motivo": "HTTP 404"
+    },
+    {
+      "nombre": "LPF Play 5",
+      "tvg_id": "FlowHistorico.lpf-play-5",
+      "archivo": "fuentes_flow_historico.json",
+      "tematica": "Deportes",
+      "url": "https://emitiendoenvivo.com:443/lpf/9.m3u8",
+      "motivo": "HTTP 404"
+    },
+    {
+      "nombre": "LPF Play 6",
+      "tvg_id": "FlowHistorico.lpf-play-6",
+      "archivo": "fuentes_flow_historico.json",
+      "tematica": "Deportes",
+      "url": "https://emitiendoenvivo.com:443/lpf/11.m3u8",
+      "motivo": "HTTP 404"
+    },
+    {
+      "nombre": "TyC Sports 24",
+      "tvg_id": "TyCSports.ar",
+      "archivo": "fuentes_noviembre_2026.json",
+      "tematica": "Deportes",
+      "url": "https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8",
+      "motivo": "HTTP 403"
+    },
+    {
+      "nombre": "CDN Deportes",
+      "tvg_id": "TvPlayES.cdn-deportes",
+      "archivo": "fuentes_tvplay_es_2026.json",
+      "tematica": "Deportes Internacionales",
+      "url": "https://hls.tvabierta.net/hls/036.m3u8",
+      "motivo": "HTTP 401"
+    },
+    {
+      "nombre": "DAZN F1",
+      "tvg_id": "FlowHistorico.dazn-f1",
+      "archivo": "fuentes_flow_historico.json",
+      "tematica": "Deportes Internacionales",
+      "url": "https://tvorb.net/ZTV/6918-live.m3u8",
+      "motivo": "sin conexión/servidor caído"
+    },
+    {
+      "nombre": "DAZN Ringside",
+      "tvg_id": "FlowHistorico.dazn-ringside",
+      "archivo": "fuentes_flow_historico.json",
+      "tematica": "Deportes Internacionales",
+      "url": "https://aegis-cloudfront-1.tubi.video/bfad29e2-5bee-44f3-8256-127324e8b106/playlist.m3u8",
+      "motivo": "HTTP 404"
+    },
+    {
+      "nombre": "Fox Tubi",
+      "tvg_id": "FlowHistorico.fox-tubi",
+      "archivo": "fuentes_flow_historico.json",
+      "tematica": "Deportes Internacionales",
+      "url": "https://live-manifest.production-public.tubi.io/live/35557bb9-7c94-40ea-85f7-c94d852f8374/playlist.m3u8",
+      "motivo": "HTTP 404"
+    },
+    {
+      "nombre": "Hard Knocks",
+      "tvg_id": "FlowHistorico.hard-knocks",
+      "archivo": "fuentes_flow_historico.json",
+      "tematica": "Deportes Internacionales",
+      "url": "https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Hard-Knocks-DistroTV/109.m3u8",
+      "motivo": "HTTP 404"
+    },
+    {
+      "nombre": "MoreThanSports TV",
+      "tvg_id": "MundoTV.0240",
+      "archivo": "fuentes_mundotv.json",
+      "tematica": "Deportes Internacionales",
+      "url": "https://mts1.iptv-playoutcenter.de/mts/mts-web/playlist.m3u8",
+      "motivo": "variante HTTP 403"
+    },
+    {
+      "nombre": "TVS Classic Sports (PRUEBA)",
+      "tvg_id": "DeportesTest20261123.tvs-classic",
+      "archivo": "fuentes_deportes_prueba_20261123.json",
+      "tematica": "Deportes Internacionales",
+      "url": "https://rpn.bozztv.com/gusa/gusa-tvs/index.m3u8",
+      "motivo": "variante HTTP 403"
+    },
+    {
+      "nombre": "TVS Sports (PRUEBA)",
+      "tvg_id": "DeportesTest20261123.tvs-sports",
+      "archivo": "fuentes_deportes_prueba_20261123.json",
+      "tematica": "Deportes Internacionales",
+      "url": "https://rpn.bozztv.com/gusa/gusa-tvssports/index.m3u8",
+      "motivo": "variante HTTP 403"
+    },
+    {
+      "nombre": "TVS Sports Bureau (PRUEBA)",
+      "tvg_id": "DeportesTest20261123.tvs-bureau",
+      "archivo": "fuentes_deportes_prueba_20261123.json",
+      "tematica": "Deportes Internacionales",
+      "url": "https://rpn.bozztv.com/gusa/gusa-tvssportsbureau/index.m3u8",
+      "motivo": "variante HTTP 403"
+    },
+    {
+      "nombre": "TVS Women Sports (PRUEBA)",
+      "tvg_id": "DeportesTest20261123.tvs-women",
+      "archivo": "fuentes_deportes_prueba_20261123.json",
+      "tematica": "Deportes Internacionales",
+      "url": "https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8",
+      "motivo": "variante HTTP 403"
+    },
+    {
+      "nombre": "Pop Radio 101.5",
+      "tvg_id": "FlowHistorico.pop-radio-101-5",
+      "archivo": "fuentes_flow_historico.json",
+      "tematica": "Música y Radio",
+      "url": "https://popradio.stweb.tv/popradio/live/playlist.m3u8",
+      "motivo": "variante HTTP 403"
+    },
+    {
+      "nombre": "Radio 10",
+      "tvg_id": "FlowHistorico.radio-10",
+      "archivo": "fuentes_flow_historico.json",
+      "tematica": "Música y Radio",
+      "url": "https://radio10.stweb.tv/radio10/live/playlist.m3u8",
+      "motivo": "variante HTTP 403"
+    },
+    {
+      "nombre": "Radio Con Vos",
+      "tvg_id": "FlowHistorico.radio-con-vos",
+      "archivo": "fuentes_flow_historico.json",
+      "tematica": "Música y Radio",
+      "url": "https://server1.stweb.tv/rcvos/live/playlist.m3u8",
+      "motivo": "segmento HTTP 403"
+    },
+    {
+      "nombre": "Vale 97.5",
+      "tvg_id": "FlowHistorico.vale-97-5",
+      "archivo": "fuentes_flow_historico.json",
+      "tematica": "Música y Radio",
+      "url": "https://vale.stweb.tv/vale/live/playlist.m3u8",
+      "motivo": "variante HTTP 403"
+    },
+    {
+      "nombre": "VM Latino Costa Rica",
+      "tvg_id": "MundoTV.0100",
+      "archivo": "fuentes_mundotv.json",
+      "tematica": "Música y Radio",
+      "url": "https://59ef525c24caa.streamlock.net/vmtv/vmlatino/playlist.m3u8",
+      "motivo": "HTTP 404"
+    },
+    {
+      "nombre": "Tastemade",
+      "tvg_id": "MundoTV.0221",
+      "archivo": "fuentes_mundotv.json",
+      "tematica": "Estilo de Vida",
+      "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00047-tastemade-tastemadees16international24i-ono/playlist.m3u8",
+      "motivo": "HTTP 504"
+    },
+    {
+      "nombre": "3ABN USA",
+      "tvg_id": "MundoTV.0185",
+      "archivo": "fuentes_mundotv.json",
+      "tematica": "Religión",
+      "url": "https://3abn.bozztv.com/3abn2/Lat_live/smil:Lat_live.smil/playlist.m3u8",
+      "motivo": "segmento HTTP 403"
+    },
+    {
+      "nombre": "JTA TV",
+      "tvg_id": "FlowHistorico.jta-tv",
+      "archivo": "fuentes_flow_historico.json",
+      "tematica": "Religión",
+      "url": "https://streaming.jtamendoza.com/hls/test.m3u8",
+      "motivo": "HTTP 404"
+    },
+    {
+      "nombre": "NSTV",
+      "tvg_id": "MundoTV.0039",
+      "archivo": "fuentes_mundotv.json",
+      "tematica": "Televisión Internacional",
+      "url": "https://sistemastr.tropicalmoonmedia.com/live/2C7CA6CECC9B8F8C3A07315FDA110936/21.m3u8",
+      "motivo": "segmento HTTP 404"
+    },
+    {
+      "nombre": "Paraguay TV",
+      "tvg_id": "ParaguayTV.py",
+      "archivo": "fuentes_populares_2026.json",
+      "tematica": "Televisión Internacional",
+      "url": "https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8",
+      "motivo": "sin conexión/servidor caído"
+    },
+    {
+      "nombre": "Red Bull TV EN",
+      "tvg_id": "MundoTV.0238",
+      "archivo": "fuentes_mundotv.json",
+      "tematica": "Televisión Internacional",
+      "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8",
+      "motivo": "variante HTTP 404"
+    },
+    {
+      "nombre": "UMC TV",
+      "tvg_id": "MundoTV.0256",
+      "archivo": "fuentes_mundotv.json",
+      "tematica": "Televisión Internacional",
+      "url": "https://streaming5.globalhostla.com/rtplive/unamirad/playlist.m3u8",
+      "motivo": "HTTP 404"
+    },
+    {
+      "nombre": "UCL Televisión LATAM ✪ | UY",
+      "tvg_id": "494",
+      "archivo": "ediciones_lista_clasica.json",
+      "tematica": "",
+      "url": "https://livedelta.cdn.antel.net.uy/out/u/url_canalu.m3u8?PlaylistM3UCL",
+      "motivo": "HTTP 404"
+    },
+    {
+      "nombre": "ZyoonTV | UY",
+      "tvg_id": "1691",
+      "archivo": "ediciones_lista_clasica.json",
+      "tematica": "",
+      "url": "https://live20.bozztv.com/giatv/giatv-ZYOONTV/ZYOONTV/playlist.m3u8?PlaylistM3UCL",
+      "motivo": "error SSL"
+    },
+    {
+      "nombre": "Fenix | AR",
+      "tvg_id": "239",
+      "archivo": "ediciones_lista_clasica.json",
+      "tematica": "",
+      "url": "https://stmvideo3.livecastv.com/fenixrioja/fenixrioja/playlist.m3u8?PlaylistM3UCL",
+      "motivo": "sin conexión/servidor caído"
+    },
+    {
+      "nombre": "FM Universo | AR",
+      "tvg_id": "1460",
+      "archivo": "ediciones_lista_clasica.json",
+      "tematica": "",
+      "url": "https://live20.bozztv.com/giatv/giatv-universotv/universotv/chunks.m3u8?PlaylistM3UCL",
+      "motivo": "error SSL"
+    },
+    {
+      "nombre": "Televideo | AR",
+      "tvg_id": "1542",
+      "archivo": "ediciones_lista_clasica.json",
+      "tematica": "",
+      "url": "https://stmvideo1.livecastv.com/televideo/televideo/playlist.m3u8?PlaylistM3UCL",
+      "motivo": "HTTP 404"
+    },
+    {
+      "nombre": "TV Solidaria | AR",
+      "tvg_id": "1370",
+      "archivo": "ediciones_lista_clasica.json",
+      "tematica": "",
+      "url": "https://canadaremar2.todostreaming.es/live/argentina-web.m3u8?PlaylistM3UCL",
+      "motivo": "error SSL"
+    },
+    {
+      "nombre": "Sublime Gracia TV | AR",
+      "tvg_id": "1003",
+      "archivo": "ediciones_lista_clasica.json",
+      "tematica": "",
+      "url": "https://5f700d5b2c46f.streamlock.net:443/sublime/sublime/playlist.m3u8?PlaylistM3UCL",
+      "motivo": "sin conexión/servidor caído"
+    }
+  ]
+}
