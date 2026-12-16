@@ -558,10 +558,10 @@ http://45.173.231.22:8000/play/a050/index.m3u8
 #EXTINF:-1 tvg-id="FlowHistorico.world-billiards-tv" tvg-name="World Billiards TV" tvg-logo="https://images-3.rakuten.tv/storage/global-live-channel/translation/artwork/80af06f2-a12e-4406-bd13-b932fd69fffe.png" group-title="Deportes Internacionales",World Billiards TV
 https://9a81dd4ee3884d0dbcacafaf0d81327a.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BilliardsTV/playlist.m3u8
 
-#EXTINF:-1 tvg-id="13T.cl" tvg-name="13 Teleseries" group-title="Películas y Series",13 Teleseries
+#EXTINF:-1 tvg-id="13T.cl" tvg-name="13 Teleseries" group-title="Canales de Ficción",13 Teleseries
 https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0188" tvg-name="A&E" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/a-e-fb5e04.jpg" group-title="Películas y Series",A&E
+#EXTINF:-1 tvg-id="Usuario20261123.0188" tvg-name="A&E" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/a-e-fb5e04.jpg" group-title="Canales de Ficción",A&E
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1al/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a02a/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
@@ -570,23 +570,23 @@ https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
 #EXT-X-TVFULL-BACKUP:{"url":"http://158.172.155.130:8000/play/a0dg/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a085/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0438" tvg-name="AMC" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/amc-dae160.jpg" group-title="Películas y Series",AMC
+#EXTINF:-1 tvg-id="Usuario20261123.0438" tvg-name="AMC" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/amc-dae160.jpg" group-title="Canales de Ficción",AMC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a08f/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a02f/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a12p/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.188.229.33:8000/play/a1jn/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0193" tvg-name="AMC Series" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/amc-series-d80be8.png" group-title="Películas y Series",AMC Series
+#EXTINF:-1 tvg-id="Usuario20261123.0193" tvg-name="AMC Series" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/amc-series-d80be8.png" group-title="Canales de Ficción",AMC Series
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://45.173.231.22:8000/play/a0ct/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0206" tvg-name="Atres Series" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/a3series-4c61c5.jpg" group-title="Películas y Series",Atres Series
+#EXTINF:-1 tvg-id="Usuario20261123.0206" tvg-name="Atres Series" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/a3series-4c61c5.jpg" group-title="Canales de Ficción",Atres Series
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1em/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a08c/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0196" tvg-name="AXN" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/axn-204d5c.jpg" group-title="Películas y Series",AXN
+#EXTINF:-1 tvg-id="Usuario20261123.0196" tvg-name="AXN" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/axn-204d5c.jpg" group-title="Canales de Ficción",AXN
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://158.172.155.130:8000/play/a0df/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a065/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
@@ -596,23 +596,23 @@ http://45.173.231.22:8000/play/a08c/index.m3u8
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1ji/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a09j/index.m3u8
 
-#EXTINF:-1 tvg-id="FlowHistorico.az-corazon" tvg-name="AZ Corazón" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/az-corazon-1df91a.webp" group-title="Películas y Series",AZ Corazón
+#EXTINF:-1 tvg-id="FlowHistorico.az-corazon" tvg-name="AZ Corazón" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/az-corazon-1df91a.webp" group-title="Canales de Ficción",AZ Corazón
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=6604
 
-#EXTINF:-1 tvg-id="FlowHistorico.canela-tv" tvg-name="Canela TV" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/canela-530615.png" group-title="Películas y Series",Canela TV
+#EXTINF:-1 tvg-id="FlowHistorico.canela-tv" tvg-name="Canela TV" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/canela-530615.png" group-title="Canales de Ficción",Canela TV
 https://amg00658-amg00658c108-canelatv-international-7664.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00658-canelamediafast-canelatvlatamapp-canelatvinternational/playlist.m3u8
 
-#EXTINF:-1 tvg-id="MundoTV.0257" tvg-name="Cine Acción" group-title="Películas y Series",Cine Acción
+#EXTINF:-1 tvg-id="MundoTV.0257" tvg-name="Cine Acción" group-title="Canales de Ficción",Cine Acción
 https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0233" tvg-name="Cinecanal" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/cinecanal-325bb0.png" group-title="Películas y Series",Cinecanal
+#EXTINF:-1 tvg-id="Usuario20261123.0233" tvg-name="Cinecanal" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/cinecanal-325bb0.png" group-title="Canales de Ficción",Cinecanal
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a107/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a0au/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a05i/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a061/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0234" tvg-name="Cinemax" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/cinemax-6a2601.png" group-title="Películas y Series",Cinemax
+#EXTINF:-1 tvg-id="Usuario20261123.0234" tvg-name="Cinemax" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/cinemax-6a2601.png" group-title="Canales de Ficción",Cinemax
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://158.172.155.130:8000/play/a0db/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a017/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
@@ -622,39 +622,39 @@ http://45.173.231.22:8000/play/a061/index.m3u8
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a0w0/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a04u/index.m3u8
 
-#EXTINF:-1 tvg-id="CinePride.us" tvg-name="CinePride" group-title="Películas y Series",CinePride
+#EXTINF:-1 tvg-id="CinePride.us" tvg-name="CinePride" group-title="Canales de Ficción",CinePride
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2223
 
-#EXTINF:-1 tvg-id="Usuario20261123.0237" tvg-name="Claro Cinema" tvg-logo="https://i.imgur.com/SOLGQxQ.jpg" group-title="Películas y Series",Claro Cinema
+#EXTINF:-1 tvg-id="Usuario20261123.0237" tvg-name="Claro Cinema" tvg-logo="https://i.imgur.com/SOLGQxQ.jpg" group-title="Canales de Ficción",Claro Cinema
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a0wb/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a055/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0244" tvg-name="De Película" tvg-logo="https://raw.githubusercontent.com/luchochavezfacebook-byte/lista-clasica-/main/logos/usuario_20261123/de-pel-cula.png" group-title="Películas y Series",De Película
+#EXTINF:-1 tvg-id="Usuario20261123.0244" tvg-name="De Película" tvg-logo="https://raw.githubusercontent.com/luchochavezfacebook-byte/lista-clasica-/main/logos/usuario_20261123/de-pel-cula.png" group-title="Canales de Ficción",De Película
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1j2/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1ec/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a07j/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0242" tvg-name="DHE" tvg-logo="https://i.imgur.com/nsttoEa.png" group-title="Películas y Series",DHE
+#EXTINF:-1 tvg-id="Usuario20261123.0242" tvg-name="DHE" tvg-logo="https://i.imgur.com/nsttoEa.png" group-title="Canales de Ficción",DHE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a13k/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a071/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0001" tvg-name="ENT Channel" tvg-logo="https://static.elektamedia.com/ch/entch.png" group-title="Películas y Series",ENT Channel
+#EXTINF:-1 tvg-id="Usuario20261123.0001" tvg-name="ENT Channel" tvg-logo="https://static.elektamedia.com/ch/entch.png" group-title="Canales de Ficción",ENT Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0300" tvg-name="Europa Europa" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/europa-europa-f9dd91.png" group-title="Películas y Series",Europa Europa
+#EXTINF:-1 tvg-id="Usuario20261123.0300" tvg-name="Europa Europa" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/europa-europa-f9dd91.png" group-title="Canales de Ficción",Europa Europa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1d4/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a0y3/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a0d1/index.m3u8
 
-#EXTINF:-1 tvg-id="FilmRiseClassicTV.us" tvg-name="FilmRise Classic TV" group-title="Películas y Series",FilmRise Classic TV
+#EXTINF:-1 tvg-id="FilmRiseClassicTV.us" tvg-name="FilmRise Classic TV" group-title="Canales de Ficción",FilmRise Classic TV
 https://d2tv4k5moji5m7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/master.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0303" tvg-name="FX" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/fx-d60a62.png" group-title="Películas y Series",FX
+#EXTINF:-1 tvg-id="Usuario20261123.0303" tvg-name="FX" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/fx-d60a62.png" group-title="Canales de Ficción",FX
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a09l/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a10h/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
@@ -663,37 +663,37 @@ https://d2tv4k5moji5m7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1hw/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a06b/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0311" tvg-name="Golden" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/golden-adf5e5.png" group-title="Películas y Series",Golden
+#EXTINF:-1 tvg-id="Usuario20261123.0311" tvg-name="Golden" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/golden-adf5e5.png" group-title="Canales de Ficción",Golden
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a0cz/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a0xm/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a0y1/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a0cp/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0310" tvg-name="Golden Edge" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/golden-edge-339f45.png" group-title="Películas y Series",Golden Edge
+#EXTINF:-1 tvg-id="Usuario20261123.0310" tvg-name="Golden Edge" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/golden-edge-339f45.png" group-title="Canales de Ficción",Golden Edge
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a0y0/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a0cy/index.m3u8
 
-#EXTINF:-1 tvg-id="FlowHistorico.grjngo" tvg-name="Grjngo" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/grjngo-b40225.webp" group-title="Películas y Series",Grjngo
+#EXTINF:-1 tvg-id="FlowHistorico.grjngo" tvg-name="Grjngo" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/grjngo-b40225.webp" group-title="Canales de Ficción",Grjngo
 https://amogonetworx-grjngo-2-eu.plex.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="HallmarkMoviesMore.us" tvg-name="Hallmark Movies & More" group-title="Películas y Series",Hallmark Movies & More
+#EXTINF:-1 tvg-id="HallmarkMoviesMore.us" tvg-name="Hallmark Movies & More" group-title="Canales de Ficción",Hallmark Movies & More
 https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
 
-#EXTINF:-1 tvg-id="Usuario20261123.0316" tvg-name="HBO" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/hbo-aeb3c1.png" group-title="Películas y Series",HBO
+#EXTINF:-1 tvg-id="Usuario20261123.0316" tvg-name="HBO" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/hbo-aeb3c1.png" group-title="Canales de Ficción",HBO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a12r/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1cx/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1jg/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a08k/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0313" tvg-name="HBO 2" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/hbo-2-09ea2c.png" group-title="Películas y Series",HBO 2
+#EXTINF:-1 tvg-id="Usuario20261123.0313" tvg-name="HBO 2" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/hbo-2-09ea2c.png" group-title="Canales de Ficción",HBO 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1cz/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a0af/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0315" tvg-name="HBO Family" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/hbo-family-914dd2.webp" group-title="Películas y Series",HBO Family
+#EXTINF:-1 tvg-id="Usuario20261123.0315" tvg-name="HBO Family" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/hbo-family-914dd2.webp" group-title="Canales de Ficción",HBO Family
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a13m/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a0ai/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
@@ -701,12 +701,12 @@ http://45.173.231.22:8000/play/a0af/index.m3u8
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a0tz/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a073/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0317" tvg-name="HBO Mundi" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/hbo-mundi-715690.png" group-title="Películas y Series",HBO Mundi
+#EXTINF:-1 tvg-id="Usuario20261123.0317" tvg-name="HBO Mundi" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/hbo-mundi-715690.png" group-title="Canales de Ficción",HBO Mundi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a0x6/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a0a1/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0319" tvg-name="HBO Plus" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/hbo-plus-3fd380.png" group-title="Películas y Series",HBO Plus
+#EXTINF:-1 tvg-id="Usuario20261123.0319" tvg-name="HBO Plus" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/hbo-plus-3fd380.png" group-title="Canales de Ficción",HBO Plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a0ag/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1cy/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
@@ -715,17 +715,17 @@ http://45.173.231.22:8000/play/a0a1/index.m3u8
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a0y5/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a0d2/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0318" tvg-name="HBO POP" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/hbo-pop-15c3b9.png" group-title="Películas y Series",HBO POP
+#EXTINF:-1 tvg-id="Usuario20261123.0318" tvg-name="HBO POP" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/hbo-pop-15c3b9.png" group-title="Canales de Ficción",HBO POP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a139/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a06q/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0321" tvg-name="HBO Signature" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/hbo-signature-9d66b1.webp" group-title="Películas y Series",HBO Signature
+#EXTINF:-1 tvg-id="Usuario20261123.0321" tvg-name="HBO Signature" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/hbo-signature-9d66b1.webp" group-title="Canales de Ficción",HBO Signature
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a0x5/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a0a0/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0323" tvg-name="HBO Xtreme" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/hbo-xtreme-a8fda5.jpg" group-title="Películas y Series",HBO Xtreme
+#EXTINF:-1 tvg-id="Usuario20261123.0323" tvg-name="HBO Xtreme" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/hbo-xtreme-a8fda5.jpg" group-title="Canales de Ficción",HBO Xtreme
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a074/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a13n/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
@@ -735,36 +735,36 @@ http://45.173.231.22:8000/play/a0a0/index.m3u8
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a0ty/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a0ah/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0334" tvg-name="Kanal D Drama" tvg-logo="https://i.ibb.co/7ykfjhL/unnamed-removebg.png" group-title="Películas y Series",Kanal D Drama
+#EXTINF:-1 tvg-id="Usuario20261123.0334" tvg-name="Kanal D Drama" tvg-logo="https://i.ibb.co/7ykfjhL/unnamed-removebg.png" group-title="Canales de Ficción",Kanal D Drama
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://45.173.231.22:8000/play/a0cf/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0339" tvg-name="Lifetime" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="Películas y Series",Lifetime
+#EXTINF:-1 tvg-id="Usuario20261123.0339" tvg-name="Lifetime" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="Canales de Ficción",Lifetime
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a0b9/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1cw/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a19a/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a01m/index.m3u8
 
-#EXTINF:-1 tvg-id="MagnificentMoviesNetwork.us" tvg-name="Magnificent Movies Network" group-title="Películas y Series",Magnificent Movies Network
+#EXTINF:-1 tvg-id="MagnificentMoviesNetwork.us" tvg-name="Magnificent Movies Network" group-title="Canales de Ficción",Magnificent Movies Network
 https://mmn1.b-cdn.net/hls/MMN-HLS.m3u8
 
-#EXTINF:-1 tvg-id="MyTimeMovies.int" tvg-name="MyTime Movies" group-title="Películas y Series",MyTime Movies
+#EXTINF:-1 tvg-id="MyTimeMovies.int" tvg-name="MyTime Movies" group-title="Canales de Ficción",MyTime Movies
 https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0359" tvg-name="Pasiones" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/pasiones-5e9100.png" group-title="Películas y Series",Pasiones
+#EXTINF:-1 tvg-id="Usuario20261123.0359" tvg-name="Pasiones" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/pasiones-5e9100.png" group-title="Canales de Ficción",Pasiones
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a136/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a06n/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0362" tvg-name="RCN Novelas" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/rcn-novelas-2bd67a.png" group-title="Películas y Series",RCN Novelas
+#EXTINF:-1 tvg-id="Usuario20261123.0362" tvg-name="RCN Novelas" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/rcn-novelas-2bd67a.png" group-title="Canales de Ficción",RCN Novelas
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1k8/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1k5/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a0uv/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a049/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0372" tvg-name="Sony" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/sony-channel-ccdb29.png" group-title="Películas y Series",Sony
+#EXTINF:-1 tvg-id="Usuario20261123.0372" tvg-name="Sony" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/sony-channel-ccdb29.png" group-title="Canales de Ficción",Sony
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a09m/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://158.172.155.130:8000/play/a0dc/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
@@ -773,13 +773,13 @@ http://45.173.231.22:8000/play/a049/index.m3u8
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a0w1/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a063/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0694" tvg-name="Sony Movies" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/sony-movies-dc91bb.webp" group-title="Películas y Series",Sony Movies
+#EXTINF:-1 tvg-id="Usuario20261123.0694" tvg-name="Sony Movies" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/sony-movies-dc91bb.webp" group-title="Canales de Ficción",Sony Movies
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a0cg/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1jo/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.188.229.33:8000/play/a1b9/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0375" tvg-name="Space" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/space-b28f2c.png" group-title="Películas y Series",Space
+#EXTINF:-1 tvg-id="Usuario20261123.0375" tvg-name="Space" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/space-b28f2c.png" group-title="Canales de Ficción",Space
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1ik/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a10d/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
@@ -788,42 +788,42 @@ http://45.188.229.33:8000/play/a1b9/index.m3u8
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1hv/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a067/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0376" tvg-name="Star Channel" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/star-channel-d1a02f.png" group-title="Películas y Series",Star Channel
+#EXTINF:-1 tvg-id="Usuario20261123.0376" tvg-name="Star Channel" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/star-channel-d1a02f.png" group-title="Canales de Ficción",Star Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a10i/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a09o/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1ku/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a06c/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0377" tvg-name="Studio Universal" tvg-logo="https://raw.githubusercontent.com/luchochavezfacebook-byte/lista-clasica-/main/logos/usuario_20261123/studio-universal.png" group-title="Películas y Series",Studio Universal
+#EXTINF:-1 tvg-id="Usuario20261123.0377" tvg-name="Studio Universal" tvg-logo="https://raw.githubusercontent.com/luchochavezfacebook-byte/lista-clasica-/main/logos/usuario_20261123/studio-universal.png" group-title="Canales de Ficción",Studio Universal
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a0u2/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a0al/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0381" tvg-name="TCM" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/tcm-8115f8.png" group-title="Películas y Series",TCM
+#EXTINF:-1 tvg-id="Usuario20261123.0381" tvg-name="TCM" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/tcm-8115f8.png" group-title="Canales de Ficción",TCM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a0d0/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a0y2/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a0b0/index.m3u8
 
-#EXTINF:-1 tvg-id="PlayTVFree.TelemundoAccion" tvg-name="Telemundo Acción" group-title="Películas y Series",Telemundo Acción
+#EXTINF:-1 tvg-id="PlayTVFree.TelemundoAccion" tvg-name="Telemundo Acción" group-title="Canales de Ficción",Telemundo Acción
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 https://xumo-drct-ch835-ekq0p.fast.nbcuni.com/live/master.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0410" tvg-name="Tlnovelas" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/tlnovelas-fdd905.webp" group-title="Películas y Series",Tlnovelas
+#EXTINF:-1 tvg-id="Usuario20261123.0410" tvg-name="Tlnovelas" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/tlnovelas-fdd905.webp" group-title="Canales de Ficción",Tlnovelas
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1d9/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1ea/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a07i/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0385" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/tnt-d5ba94.png" group-title="Películas y Series",TNT
+#EXTINF:-1 tvg-id="Usuario20261123.0385" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/tnt-d5ba94.png" group-title="Canales de Ficción",TNT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a106/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a0b2/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1kv/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a060/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0387" tvg-name="TNT Novelas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png" group-title="Películas y Series",TNT Novelas
+#EXTINF:-1 tvg-id="Usuario20261123.0387" tvg-name="TNT Novelas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png" group-title="Canales de Ficción",TNT Novelas
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1dq/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1jt/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
@@ -832,30 +832,30 @@ http://45.173.231.22:8000/play/a060/index.m3u8
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a0uz/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a02j/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0390" tvg-name="TNT Series" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/tnt-series-42bf42.png" group-title="Películas y Series",TNT Series
+#EXTINF:-1 tvg-id="Usuario20261123.0390" tvg-name="TNT Series" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/tnt-series-42bf42.png" group-title="Canales de Ficción",TNT Series
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1js/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a12q/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a08g/index.m3u8
 
-#EXTINF:-1 tvg-id="TVSeries.br" tvg-name="TV Series Clásicas Brasil" group-title="Películas y Series",TV Series Clásicas Brasil
+#EXTINF:-1 tvg-id="TVSeries.br" tvg-name="TV Series Clásicas Brasil" group-title="Canales de Ficción",TV Series Clásicas Brasil
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0418" tvg-name="Universal Cinema" tvg-logo="https://i.imgur.com/XxfET68.png" group-title="Películas y Series",Universal Cinema
+#EXTINF:-1 tvg-id="Usuario20261123.0418" tvg-name="Universal Cinema" tvg-logo="https://i.imgur.com/XxfET68.png" group-title="Canales de Ficción",Universal Cinema
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1lj/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a0ao/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0419" tvg-name="Universal Comedy" tvg-logo="https://i.imgur.com/avBL8pQ.png" group-title="Películas y Series",Universal Comedy
+#EXTINF:-1 tvg-id="Usuario20261123.0419" tvg-name="Universal Comedy" tvg-logo="https://i.imgur.com/avBL8pQ.png" group-title="Canales de Ficción",Universal Comedy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 http://45.173.231.22:8000/play/a0ap/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0420" tvg-name="Universal Premiere" tvg-logo="https://i.imgur.com/KdFk80C.png" group-title="Películas y Series",Universal Premiere
+#EXTINF:-1 tvg-id="Usuario20261123.0420" tvg-name="Universal Premiere" tvg-logo="https://i.imgur.com/KdFk80C.png" group-title="Canales de Ficción",Universal Premiere
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a0u4/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a0an/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0766" tvg-name="Universal TV" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/universal-tv-19d216.png" group-title="Películas y Series",Universal TV
+#EXTINF:-1 tvg-id="Usuario20261123.0766" tvg-name="Universal TV" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/universal-tv-19d216.png" group-title="Canales de Ficción",Universal TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a09s/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1kx/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
@@ -864,13 +864,13 @@ http://45.173.231.22:8000/play/a0an/index.m3u8
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a12m/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.188.229.33:8000/play/a1b8/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0415" tvg-name="USA" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/usa.png" group-title="Películas y Series",USA
+#EXTINF:-1 tvg-id="Usuario20261123.0415" tvg-name="USA" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/usa.png" group-title="Canales de Ficción",USA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a0ba/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a0xz/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a0cx/index.m3u8
 
-#EXTINF:-1 tvg-id="Usuario20261123.0424" tvg-name="Warner TV" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/warner-tv-5b2ebc.png" group-title="Películas y Series",Warner TV
+#EXTINF:-1 tvg-id="Usuario20261123.0424" tvg-name="Warner TV" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/warner-tv-5b2ebc.png" group-title="Canales de Ficción",Warner TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1b3/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a18o/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
@@ -882,14 +882,14 @@ http://45.173.231.22:8000/play/a0cx/index.m3u8
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a10a/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.173.231.22:8000/play/a09q/index.m3u8
 
-#EXTINF:-1 tvg-id="WhiplashCinema.us" tvg-name="Whiplash Cinema" group-title="Películas y Series",Whiplash Cinema
+#EXTINF:-1 tvg-id="WhiplashCinema.us" tvg-name="Whiplash Cinema" group-title="Canales de Ficción",Whiplash Cinema
 https://cdn.whiplash.cc/whiplash-cinema/index.m3u8
 
-#EXTINF:-1 tvg-id="XtremaCineClasico.ar" tvg-name="Xtrema Cine Clásico" group-title="Películas y Series",Xtrema Cine Clásico
+#EXTINF:-1 tvg-id="XtremaCineClasico.ar" tvg-name="Xtrema Cine Clásico" group-title="Canales de Ficción",Xtrema Cine Clásico
 #EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1460
 https://stmv6.voxtvhd.com.br/cineclasico/cineclasico/playlist.m3u8
 
-#EXTINF:-1 tvg-id="XtremaTerror.ar" tvg-name="Xtrema Terror" group-title="Películas y Series",Xtrema Terror
+#EXTINF:-1 tvg-id="XtremaTerror.ar" tvg-name="Xtrema Terror" group-title="Canales de Ficción",Xtrema Terror
 #EXTVLCOPT:http-referrer=https://xtrematv.com/?p=1456
 https://stmv6.voxtvhd.com.br/cineterror/cineterror/playlist.m3u8
 
