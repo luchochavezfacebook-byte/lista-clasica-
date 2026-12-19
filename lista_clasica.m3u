@@ -358,12 +358,12 @@ http://45.173.231.22:8000/play/a062/index.m3u8
 
 #EXTINF:-1 tvg-id="Usuario20261123.0287" tvg-name="ESPN Premium" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/espn-premium-193a85.png" group-title="Deportes",ESPN Premium
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1di/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a13l/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
-#EXT-X-TVFULL-BACKUP:{"url":"http://45.173.231.22:8000/play/a0ae/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a1l4/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
 #EXT-X-TVFULL-BACKUP:{"url":"http://45.188.229.33:8000/play/a0tv/index.m3u8","headers":{"User-Agent":"Mozilla/5.0"}}
-http://45.173.231.22:8000/play/a072/index.m3u8
+#EXT-X-TVFULL-BACKUP:{"url":"https://ym9yzq.fubo18.com/espnpremium/mono.m3u8?token=5e2176f884575a5b024bda8c901b4b8401c3e105-5a-1797739610-1797721610","headers":{"User-Agent":"Mozilla/5.0"}}
+#EXT-X-TVFULL-BACKUP:{"url":"https://am91cm5leq.fubo18.com/disney33/mono.m3u8?token=2e2d2c5648ec9083688badbc37bdfd80125af64d-fb-1797739919-1797721919","headers":{"User-Agent":"Mozilla/5.0"}}
+http://45.188.229.33:8000/play/a1di/index.m3u8
 
 #EXTINF:-1 tvg-id="Usuario20261123.0579" tvg-name="Eventos" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/eventos-452e8c.png" group-title="Deportes",Eventos
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
