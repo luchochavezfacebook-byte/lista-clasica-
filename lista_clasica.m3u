@@ -358,8 +358,6 @@ http://45.173.231.22:8000/play/a062/index.m3u8
 
 #EXTINF:-1 tvg-id="Usuario20261123.0287" tvg-name="ESPN Premium" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/espn-premium-193a85.png" group-title="Deportes",ESPN Premium
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXT-X-TVFULL-BACKUP:{"url":"https://am91cm5leq.fubo18.com/espnpremium/mono.m3u8?token=26ce53ff4d41984fbd1cef65299c8fdec0062f5e-40-1797742943-1797724943","headers":{"User-Agent":"Mozilla/5.0"}}
-#EXT-X-TVFULL-BACKUP:{"url":"https://bgvnzw5k.fubo18.com/disney33/mono.m3u8?token=648af0335db7d87f4b20a9a76bbe5229d2c4fc33-40-1797743061-1797725061","headers":{"User-Agent":"Mozilla/5.0"}}
 http://45.188.229.33:8000/play/a1di/index.m3u8
 
 #EXTINF:-1 tvg-id="Usuario20261123.0579" tvg-name="Eventos" tvg-logo="https://raw.githubusercontent.com/ByRafaelSystem/futboltotal-links/main/logos/eventos-452e8c.png" group-title="Deportes",Eventos
